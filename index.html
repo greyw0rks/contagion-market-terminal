@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8e7e2">
+  <meta name="description" content="CONTAGION is a Solana-first research terminal with live CoinGecko market prices and clear data coverage.">
+  <title>CONTAGION — Solana market intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#" aria-label="CONTAGION home"><span aria-hidden="true">✱</span> CONTAGION</a>
+    <nav aria-label="Main navigation"><a data-landing-link href="#film">Launch film</a><a data-landing-link href="#coverage">Data coverage</a></nav>
+    <a href="#terminal" class="button dark">Open terminal</a>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="landing">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>SOLANA MARKET INTELLIGENCE</p>
+          <h1 id="hero-title">Follow<br>the money.<br><em>Understand<br>the risk.</em></h1>
+          <p class="hero-description">Start with live prices for SOL and five market benchmarks. See exactly which research feeds are connected.</p>
+          <div class="actions"><a class="button lime" href="#terminal">Open terminal</a><a class="button outline" href="#film"><span class="play" aria-hidden="true"></span>Watch launch film</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-grid"></div><div class="art-field"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="art-label"><span>✱</span><span>CONTAGION<br>SOLANA / USD</span></div>
+        </div>
+      </section>
+      <section class="market-strip" aria-labelledby="market-heading">
+        <div class="strip-title"><h2 id="market-heading">Market pulse</h2><p id="landing-status" class="feed-state" role="status">Connecting to CoinGecko…</p></div>
+        <div class="strip-quotes" id="landing-quotes"></div>
+      </section>
+      <section class="film-section" id="film" aria-labelledby="film-title">
+        <div class="section-copy"><p class="eyebrow">THE LAUNCH FILM</p><h2 id="film-title">A first look at CONTAGION.</h2><p>Get to know the terminal and the market feed behind it.</p><small>Music: <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844">“Cipher” by Kevin MacLeod</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (edited).</small></div>
+        <video id="launch-film" controls preload="none" playsinline poster="launch-poster.jpg" aria-label="CONTAGION launch film"><source src="launch.mp4" type="video/mp4"></video>
+      </section>
+      <section class="coverage" id="coverage" aria-labelledby="coverage-title">
+        <div class="section-copy"><p class="eyebrow">DATA COVERAGE</p><h2 id="coverage-title">Know what you’re looking at.</h2><p>Every market quote carries a provider timestamp. Research panels identify the inputs they still need.</p></div>
+        <div class="coverage-grid">
+          <article><div class="card-tag">COINGECKO PRO</div><h3>Market prices</h3><p>USD prices and 24-hour changes for SOL, BTC, ETH, USDC, JUP, and BONK.</p><a href="#terminal" class="button dark">View quotes</a></article>
+          <article><div class="card-tag">SOURCE PENDING</div><h3>Capital flows</h3><p>Sector rotation and wallet activity require verified Solana transaction data.</p><a href="#flows" class="text-link">View required inputs</a></article>
+          <article><div class="card-tag">SOURCE PENDING</div><h3>Systemic risk</h3><p>Risk indicators depend on lending positions, pool reserves, and protocol relationships.</p><a href="#risk" class="text-link">View required inputs</a></article>
+        </div>
+      </section>
+    </div>
+    <section id="terminal" hidden aria-labelledby="terminal-title">
+      <aside class="terminal-sidebar"><a class="side-mark" href="#" aria-label="Back to home">✱</a><nav aria-label="Research modules" id="research-nav"></nav></aside>
+      <div class="terminal-workspace">
+        <div class="terminal-head">
+          <div><div class="eyebrow">SOLANA INTELLIGENCE</div><h1 id="terminal-title" tabindex="-1">Market terminal</h1><p id="terminal-summary"></p></div>
+          <a class="button dark" href="#">Back to home</a>
+        </div>
+        <div id="terminal-content"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#" aria-label="CONTAGION home"><span aria-hidden="true">✱</span> CONTAGION</a><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">Market data by CoinGecko</a></footer>
+</body>
+</html>
