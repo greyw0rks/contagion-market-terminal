@@ -1,59 +1,80 @@
 const modules = {
   terminal: ['Market terminal', 'Latest CoinGecko USD prices and 24-hour changes.'],
   rotation: ['Capital rotation', 'Sector classifications and deduplicated Solana swap history are required to measure net buying.'],
-  flows: ['Flow explorer', 'Verified Solana transactions and venue classifications are required to trace swaps, transfers, and liquidity events.'],
-  graph: ['Dependency graph', 'Verified protocol, collateral, and settlement relationships are required to map financial dependencies.'],
+  flows: ['Flow explorer', 'Inspect finalized SOL and USDC swaps in a monitored Orca pool.'],
+  graph: ['Dependency graph', 'Follow the verified relationships from the Orca pool to its SOL and USDC reserves.'],
   cohorts: ['Wallet cohorts', 'Verified addresses and historical wallet activity are required to compare cohorts.'],
-  risk: ['Systemic risk', 'Lending positions, collateral concentrations, and liquidity measures are required to calculate a stress index.'],
+  risk: ['Systemic risk', 'Inspect measured reserve exposure in the monitored pool.'],
   radar: ['Risk radar', 'Verified historical observations are required to flag market anomalies.'],
   lab: ['Stress lab', 'Verified collateral, debt, and protocol thresholds are required to simulate liquidation exposure.'],
   liquidations: ['Liquidations', 'Protocol lending positions and current thresholds are required to identify liquidation eligibility.'],
-  liquidity: ['Liquidity', 'Live pool reserves and reserve events are required to measure liquidity movement.'],
+  liquidity: ['Liquidity', 'Check the SOL and USDC balances of the verified Orca reserve accounts.'],
   stable: ['Stablecoins', 'The market feed includes the latest CoinGecko USDC price.'],
   rwa: ['Tokenized assets', 'A verified Solana asset registry and instrument-level prices are required to track tokenized assets.'],
   replay: ['Market replay', 'Timestamped market and protocol snapshots are required to reconstruct earlier conditions.'],
-  research: ['Research', 'Research notes will appear here as verified inputs become available.'],
+  research: ['Research', 'Read the archived Orca investigation and inspect the calculations and evidence.'],
+  investigation: ['Orca investigation', 'A reproducible record of finalized swaps and pool reserves.'],
   alerts: ['Alerts', 'Continuous data ingestion and a delivery service are required to run threshold alerts.'],
   developer: ['Developer', 'The market quotes endpoint serves USD prices and 24-hour changes for the terminal.']
 };
 const symbols = ['SOL','BTC','ETH','USDC','JUP','BONK'];
-const state = {quotes:[], pending:false, failure:'', route:'', requestedAt:0};
+const evidenceRoutes = new Set(['flows','graph','risk','liquidity','research','investigation']);
+const state = {quotes:[], feed:'current',pending:false, failure:'', route:'', requestedAt:0};
 const quotesApi = '/api/market-quotes';
 const byId = id => document.getElementById(id);
 const number = (value,digits) => new Intl.NumberFormat('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(value);
 const price = value => '$' + number(value,value < .001 ? 8 : value < 2 ? 4 : 2);
 const change = value => Number.isFinite(value) ? (value < 0 ? '−' : value > 0 ? '+' : '') + number(Math.abs(value),2) + '%' : '—';
 const direction = value => value > 0 ? 'positive' : value < 0 ? 'negative' : '';
-const time = timestamp => new Date(timestamp * 1000).toISOString().slice(11,19) + ' UTC';
+const iso = timestamp => new Date(timestamp * 1000).toISOString();
+const time = timestamp => iso(timestamp).slice(0,19).replace('T',' ') + ' UTC';
+
+function quoteStatus(expected,quotes) {
+  if (!quotes.length) return state.failure || (state.pending ? 'Connecting to CoinGecko…' : 'Market quotes unavailable.');
+  const missing = expected.filter(symbol => !quotes.some(quote => quote.symbol === symbol));
+  const coverage = quotes.length + ' of ' + expected.length + ' assets';
+  const freshness = state.feed === 'cached' ? ' · Last available quotes' : '';
+  const age = time(Math.min(...quotes.map(quote => quote.updatedAt)));
+  return 'CoinGecko Pro · ' + coverage + freshness + ' · Oldest quote ' + age +
+    (missing.length ? ' · Unavailable: ' + missing.join(', ') : '');
+}
 
 function renderLandingQuotes() {
   byId('landing-quotes').innerHTML = state.quotes.map(quote => `<div class="strip-quote">
     <b>${quote.symbol}</b><strong>${price(quote.price)}</strong><span class="change ${direction(quote.change)}">${change(quote.change)}</span></div>`).join('');
-  byId('landing-status').textContent = state.quotes.length
-    ? 'CoinGecko · ' + time(Math.min(...state.quotes.map(quote => quote.updatedAt)))
-    : state.failure || 'Connecting to CoinGecko…';
+  byId('landing-status').textContent = quoteStatus(symbols,state.quotes);
 }
 
-function renderTerminal() {
+function renderTerminal(navigation = true) {
   if (!state.route) return;
   const [title,summary] = modules[state.route];
   byId('terminal-title').textContent = title;
   byId('terminal-summary').textContent = summary;
-  byId('research-nav').innerHTML = Object.entries(modules).map(([key,[label]]) =>
+  if (navigation) byId('research-nav').innerHTML = Object.entries(modules).map(([key,[label]]) =>
     `<a href="#${key}" ${state.route === key ? 'aria-current="page"' : ''}>${label}</a>`).join('');
   const content = byId('terminal-content');
   if (['terminal','stable'].includes(state.route)) {
     const stableOnly = state.route === 'stable';
     const quotes = stableOnly ? state.quotes.filter(quote => quote.symbol === 'USDC') : state.quotes;
+    const expected = stableOnly ? ['USDC'] : symbols;
     content.innerHTML = `<section class="research-panel"><div class="panel-heading"><div><h2>${stableOnly ? 'USDC market price' : 'Market quotes'}</h2>
-      <p role="status">${quotes.length ? 'Source: CoinGecko Pro' : state.failure || (state.pending ? 'Connecting to CoinGecko…' : 'Market quotes unavailable.')}</p></div>
+      <p role="status">${quoteStatus(expected,quotes)}</p></div>
       <button type="button" class="button dark" id="refresh" aria-disabled="${state.pending}">Refresh</button></div>
       ${quotes.length ? `<div class="table-wrap"><table><thead><tr><th scope="col">Asset</th><th scope="col">USD price</th><th scope="col">24h change</th><th scope="col">Provider update</th></tr></thead>
-      <tbody>${quotes.map(quote => `<tr><th scope="row">${quote.symbol}</th><td>${price(quote.price)}</td><td class="${direction(quote.change)}">${change(quote.change)}</td><td>${time(quote.updatedAt)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      <tbody>${expected.map(symbol => {
+        const quote = quotes.find(item => item.symbol === symbol);
+        return quote
+          ? `<tr><th scope="row">${symbol}</th><td>${price(quote.price)}</td><td class="${direction(quote.change)}">${change(quote.change)}</td><td><time datetime="${iso(quote.updatedAt)}">${time(quote.updatedAt)}</time></td></tr>`
+          : `<tr><th scope="row">${symbol}</th><td colspan="3">Unavailable</td></tr>`;
+      }).join('')}</tbody></table></div>` : ''}
       </section>`;
     byId('refresh').addEventListener('click',() => {
       if (!state.pending) refreshQuotes(true);
     });
+    return;
+  }
+  if (evidenceRoutes.has(state.route)) {
+    renderInvestigation(content,state.route);
     return;
   }
   content.innerHTML = state.route === 'developer'
@@ -64,7 +85,7 @@ function renderTerminal() {
 function refreshViews() {
   const hadFocus = document.activeElement?.id === 'refresh';
   renderLandingQuotes();
-  if (['terminal','stable'].includes(state.route)) renderTerminal();
+  if (['terminal','stable'].includes(state.route)) renderTerminal(false);
   if (hadFocus) byId('refresh')?.focus();
 }
 
@@ -83,6 +104,7 @@ async function refreshQuotes(force = false) {
     const response = await fetch(quotesApi,{headers:{accept:'application/json'},signal:AbortSignal.timeout(10000)});
     if (!response.ok) throw new Error('Market feed unavailable');
     const body = await response.json();
+    state.feed = body.feed === 'cached' ? 'cached' : 'current';
     const now = Date.now() / 1000;
     const bySymbol = new Map(body.quotes.filter(quote =>
       symbols.includes(quote.symbol) && Number.isFinite(quote.price) && quote.price > 0 &&
@@ -101,6 +123,7 @@ async function refreshQuotes(force = false) {
 
 function route(focus = false) {
   const key = location.hash.slice(1);
+  if (key === 'main' && state.route) return;
   const nextRoute = Object.hasOwn(modules,key) ? key : '';
   const changed = state.route !== nextRoute;
   if (nextRoute) byId('launch-film').pause();
@@ -121,6 +144,12 @@ function route(focus = false) {
   }
 }
 
+document.querySelector('.skip').addEventListener('click',event => {
+  event.preventDefault();
+  const target = byId(state.route ? 'terminal-title' : 'main');
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'start'});
+});
 window.addEventListener('hashchange',() => route(true));
 document.addEventListener('visibilitychange',() => refreshQuotes());
 route();

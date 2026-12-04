@@ -1,0 +1,109 @@
+{
+  "methodology": "orca-vault-deltas-v1",
+  "capturedAt": "2026-12-04T09:57:56.501Z",
+  "commitment": "finalized",
+  "pool": {
+    "name": "Orca SOL / USDC",
+    "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+    "program": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc"
+  },
+  "counts": {
+    "candidates": 8,
+    "verified": 2,
+    "unavailable": 6,
+    "excluded": 0
+  },
+  "events": [
+    {
+      "signature": "2hPQnQu4C4mv9kccsC3Do3KaJuHX6YLAQWmxknstA6ifK8pffzt9ZDorM4bjZsK388pfydWJ45NUmMSuUEec8ejZ",
+      "slot": 477331656,
+      "time": "2026-12-04T09:57:43.000Z",
+      "kind": "Swap",
+      "from": "USDC",
+      "to": "SOL",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "228166887446280",
+          "after": "228155065451906",
+          "delta": "-11821994374"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "2121304252681",
+          "after": "2122089914416",
+          "delta": "785661735"
+        }
+      ],
+      "outflowShareBps": 0,
+      "explorer": "https://explorer.solana.com/tx/2hPQnQu4C4mv9kccsC3Do3KaJuHX6YLAQWmxknstA6ifK8pffzt9ZDorM4bjZsK388pfydWJ45NUmMSuUEec8ejZ"
+    },
+    {
+      "signature": "2k8FW6RenvZpMQ4HT9c4h76SZHTRicyg5oupCAAgkd9yKuXqimFn86JsBQNWB7ckyLu8Zag4dGJ4YraB5jsn7J64",
+      "slot": 477331655,
+      "time": "2026-12-04T09:57:42.000Z",
+      "kind": "Swap",
+      "from": "USDC",
+      "to": "SOL",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "228222226080192",
+          "after": "228166887446280",
+          "delta": "-55338633912"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "2117626790525",
+          "after": "2121304252681",
+          "delta": "3677462156"
+        }
+      ],
+      "outflowShareBps": 2,
+      "explorer": "https://explorer.solana.com/tx/2k8FW6RenvZpMQ4HT9c4h76SZHTRicyg5oupCAAgkd9yKuXqimFn86JsBQNWB7ckyLu8Zag4dGJ4YraB5jsn7J64"
+    }
+  ],
+  "net": [
+    {
+      "symbol": "SOL",
+      "decimals": 9,
+      "raw": "-67160628286"
+    },
+    {
+      "symbol": "USDC",
+      "decimals": 6,
+      "raw": "4463123891"
+    }
+  ],
+  "reserveSnapshot": {
+    "slot": 477331715,
+    "reserves": [
+      {
+        "symbol": "SOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "decimals": 9,
+        "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+        "raw": "227994483838394"
+      },
+      {
+        "symbol": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "decimals": 6,
+        "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+        "raw": "2132763368524"
+      }
+    ]
+  }
+}

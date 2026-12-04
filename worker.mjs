@@ -13,7 +13,8 @@ const query = new URLSearchParams({
 });
 let cachedQuotes = [];
 let nextRefresh = 0;
-let refreshing = false;
+let pendingRefresh;
+let refreshFailed = false;
 const decoded = new Map();
 
 function serveAsset(request, path, asset) {
@@ -66,27 +67,34 @@ async function fetchProvider(key) {
   });
   if (!quotes.length) throw new Error('No fresh market quotes');
   cachedQuotes = quotes;
+  refreshFailed = false;
   nextRefresh = Date.now() + refreshAfter;
 }
 
 async function marketQuotes(key) {
-  if (key && !refreshing && Date.now() >= nextRefresh) {
-    refreshing = true;
-    try {
-      await fetchProvider(key);
-    } catch {
+  if (key && Date.now() >= nextRefresh) {
+    pendingRefresh ??= fetchProvider(key).catch(() => {
+      refreshFailed = true;
       nextRefresh = Date.now() + 30000;
-    } finally {
-      refreshing = false;
-    }
+    }).finally(() => { pendingRefresh = undefined; });
+    await pendingRefresh;
   }
   const now = Date.now() / 1000;
   const quotes = key && cachedQuotes.filter(quote => quote.updatedAt >= now - maxAge);
+  const available = quotes?.length ?? 0;
+  const coverage = {
+    requested:coins.length,available,
+    missing:coins.filter(([,symbol]) => !quotes || !quotes.some(quote => quote.symbol === symbol)).map(([,symbol]) => symbol)
+  };
   if (!quotes?.length) {
-    return Response.json({error:'Market quotes unavailable'}, {status:503,headers:{'cache-control':'no-store'}});
+    return Response.json({error:'Market quotes unavailable',coverage}, {
+      status:503,headers:{'cache-control':'no-store','retry-after':'30'}
+    });
   }
   const oldestQuote = Math.min(...quotes.map(quote => quote.updatedAt));
-  return Response.json({quotes,oldestQuote}, {headers:{'cache-control':'private, max-age=60'}});
+  return Response.json({quotes,oldestQuote,coverage,feed:refreshFailed ? 'cached' : 'current'}, {
+    headers:{'cache-control':refreshFailed ? 'no-store' : 'public, max-age=0, s-maxage=45'}
+  });
 }
 
 export default {

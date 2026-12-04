@@ -7,6 +7,7 @@
   <meta name="description" content="CONTAGION is a Solana-first research terminal with live CoinGecko market prices and clear data coverage.">
   <title>CONTAGION — Solana market intelligence</title>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="investigation.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -22,7 +23,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span>SOLANA MARKET INTELLIGENCE</p>
           <h1 id="hero-title">Follow<br>the money.<br><em>Understand<br>the risk.</em></h1>
-          <p class="hero-description">Start with live prices for SOL and five market benchmarks. See exactly which research feeds are connected.</p>
+          <p class="hero-description">Check live market prices and trace verified SOL and USDC swaps down to the pool’s reserve accounts.</p>
           <div class="actions"><a class="button lime" href="#terminal">Open terminal</a><a class="button outline" href="#film"><span class="play" aria-hidden="true"></span>Watch launch film</a></div>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -42,8 +43,8 @@
         <div class="section-copy"><p class="eyebrow">DATA COVERAGE</p><h2 id="coverage-title">Know what you’re looking at.</h2><p>Every market quote carries a provider timestamp. Research panels identify the inputs they still need.</p></div>
         <div class="coverage-grid">
           <article><div class="card-tag">COINGECKO PRO</div><h3>Market prices</h3><p>USD prices and 24-hour changes for SOL, BTC, ETH, USDC, JUP, and BONK.</p><a href="#terminal" class="button dark">View quotes</a></article>
-          <article><div class="card-tag">SOURCE PENDING</div><h3>Capital flows</h3><p>Sector rotation and wallet activity require verified Solana transaction data.</p><a href="#flows" class="text-link">View required inputs</a></article>
-          <article><div class="card-tag">SOURCE PENDING</div><h3>Systemic risk</h3><p>Risk indicators depend on lending positions, pool reserves, and protocol relationships.</p><a href="#risk" class="text-link">View required inputs</a></article>
+          <article><div class="card-tag">VERIFIED SOLANA DATA</div><h3>Capital flows</h3><p>Trace finalized swaps and see the direction and amount that moved through one Orca pool.</p><a href="#flows" class="text-link">Open Flow Explorer</a></article>
+          <article><div class="card-tag">PUBLISHED INVESTIGATION</div><h3>Pool dependencies</h3><p>Inspect the pool’s SOL and USDC reserves, source accounts, and transaction evidence.</p><a href="#investigation" class="text-link">Read the investigation</a></article>
         </div>
       </section>
     </div>

@@ -1,4 +1,8 @@
 /dist/
+/public/
+/.vercel/
 /.env
 /.env.*
 /keys.txt
+.vercel
+.env*

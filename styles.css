@@ -90,6 +90,20 @@ th,td{padding:11px 10px;border-top:1px solid var(--line)}
 th{font:700 11px var(--mono);color:var(--muted)}
 td:not(:first-child){font-family:var(--mono);font-variant-numeric:tabular-nums}
 .badge{display:inline-flex;padding:5px 8px;border-radius:15px;background:#ded2f6;color:#413568;font:700 10px var(--mono)}
+#terminal-content>.research-panel+.research-panel,#terminal-content>.badge+.research-panel{margin-top:12px}
+.evidence-heading{background:#e7defb}
+.evidence-heading h2{margin-top:8px}
+.evidence-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin:11px 0}
+.evidence-metrics div{display:grid;gap:4px;background:var(--lime);border-radius:12px;padding:10px 12px}
+.evidence-metrics span{font-size:12px}
+.evidence-metrics strong{font:700 clamp(15px,2.2vw,25px) var(--mono);overflow-wrap:anywhere}
+.evidence-swap{border-top:1px solid var(--line);margin-top:10px;padding:9px 0}
+.evidence-swap summary{cursor:pointer;font-size:14px}
+.evidence-swap summary span{font-size:12px;color:var(--muted);padding-left:8px}
+.evidence-swap .evidence-signature{font:12px var(--mono);overflow-wrap:anywhere}
+.research-panel .text-link{text-decoration:underline;text-underline-offset:3px}
+.evidence-swap .table-wrap{margin-top:10px}
+@media(max-width:650px){.evidence-heading .panel-heading{align-items:flex-start;flex-direction:column}.evidence-swap summary span{display:block;padding:4px 0 0 16px}}
 @media(max-width:970px){
   .masthead,main,.footer{width:calc(100% - 30px)}
   .hero{min-height:475px}
