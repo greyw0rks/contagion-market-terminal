@@ -70,7 +70,7 @@ video{width:100%;aspect-ratio:16/9;display:block;object-fit:cover;border-radius:
 .footer{padding:25px 0 30px;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:13px}
 .footer .brand>span{width:32px;height:32px;font-size:22px}
 #terminal{display:grid;grid-template-columns:224px minmax(0,1fr);gap:15px;min-height:75vh}
-.terminal-sidebar{background:var(--ink);color:var(--white);border-radius:22px;padding:16px}
+.terminal-sidebar{min-width:0;background:var(--ink);color:var(--white);border-radius:22px;padding:16px}
 .side-mark{display:block;color:var(--lime);font-size:43px;line-height:1;margin:0 0 15px 7px}
 .terminal-sidebar nav{display:grid;gap:4px}
 .terminal-sidebar nav a{padding:9px 10px;font-size:13px;border-radius:10px}
@@ -124,7 +124,7 @@ td:not(:first-child){font-family:var(--mono);font-variant-numeric:tabular-nums}
   .art-field{width:min(62%,220px)}
   .strip-quotes{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}
   .film-section,.coverage{margin-top:30px}
-  .film-section,.coverage-grid,#terminal{grid-template-columns:1fr}
+  .film-section,.coverage-grid,#terminal{grid-template-columns:minmax(0,1fr)}
   .film-section{gap:14px}
   .terminal-sidebar{padding:8px}
   .side-mark{display:none}
