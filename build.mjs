@@ -10,6 +10,7 @@ const files = {
   'app.js':'text/javascript',
   'investigation.js':'text/javascript',
   'evidence/orca-sol-usdc.json':'application/json',
+  'evidence/orca-sol-usdc-audit.json':'application/json',
   'Manrope-LICENSE.txt':'text/plain'
 };
 const assets = Object.fromEntries(await Promise.all(Object.entries(files).map(async ([name,type]) => [

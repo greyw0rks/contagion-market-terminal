@@ -1,0 +1,412 @@
+{
+  "methodology": "orca-vault-deltas-v2",
+  "capturedAt": "2026-12-05T18:37:31.434Z",
+  "commitment": "finalized",
+  "observation": {
+    "start": "2026-12-05T18:22:31.434Z",
+    "end": "2026-12-05T18:37:31.434Z",
+    "maxAgeSeconds": 900
+  },
+  "pool": {
+    "name": "Orca SOL / USDC",
+    "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+    "program": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc"
+  },
+  "counts": {
+    "candidates": 8,
+    "verified": 6,
+    "unavailable": 2,
+    "excluded": 0
+  },
+  "discovery": {
+    "source": "CoinGecko pool trades",
+    "finalizedSlot": 477880664,
+    "rowsReturned": 300,
+    "limit": 8
+  },
+  "candidates": [
+    {
+      "signature": "4tprLbxFHxWd8DGeKyhV8m7DNXhhF56LkbyWkmaCK5ywSPKkJgUEZBPDE817ZtixL4HTvrvpj7wP7oTLxsKFRMdv",
+      "discoverySlot": 477880647,
+      "discoveryTime": "2026-12-05T18:37:25.000Z",
+      "slot": 477880647,
+      "blockTime": "2026-12-05T18:37:25.000Z",
+      "status": "verified",
+      "reason": "matched_instruction_and_vault_changes",
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      }
+    },
+    {
+      "signature": "3XPfWt8yhqenTqhWuaRAcnTt1bz9hLXoxpJibizyb4AnArX3ctsT5cWYfohD4EdKRyJ27d26BiD32H2FuCvb13SL",
+      "discoverySlot": 477880647,
+      "discoveryTime": "2026-12-05T18:37:25.000Z",
+      "slot": 477880647,
+      "blockTime": "2026-12-05T18:37:25.000Z",
+      "status": "verified",
+      "reason": "matched_instruction_and_vault_changes",
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      }
+    },
+    {
+      "signature": "2Fbr8Nfhp9aeo9XprSFytjpt3wRnBkuVUXYorgXHdooHLZQ2Abnds78P2BVF7SXMBqmL9H5euvhG1VFGED5jRLEH",
+      "discoverySlot": 477880647,
+      "discoveryTime": "2026-12-05T18:37:25.000Z",
+      "slot": 477880647,
+      "blockTime": "2026-12-05T18:37:25.000Z",
+      "status": "verified",
+      "reason": "matched_instruction_and_vault_changes",
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      }
+    },
+    {
+      "signature": "2AYSXFGAnk8KC2nuk58PmyP7Edj8utgnjimz5cFrRGryLCv9PmGH2oJRX1zr5CyZLSRWbAigNtZPsPCcaaXTazpQ",
+      "discoverySlot": 477880632,
+      "discoveryTime": "2026-12-05T18:37:22.000Z",
+      "slot": 477880632,
+      "blockTime": "2026-12-05T18:37:22.000Z",
+      "status": "verified",
+      "reason": "matched_instruction_and_vault_changes",
+      "instruction": {
+        "outerIndex": 3,
+        "innerIndex": 5,
+        "name": "swap",
+        "discriminator": "f8c69e91e17587c8"
+      }
+    },
+    {
+      "signature": "hKp3TraHBubBehgJK7CmRKpVec7xafW44NfBiCU7yRxPMaWpAHBvjD1NBqZiMDNYNdDh74Q2CrkQq1sJdGbtzgt",
+      "discoverySlot": 477880630,
+      "discoveryTime": "2026-12-05T18:37:22.000Z",
+      "slot": 477880630,
+      "blockTime": "2026-12-05T18:37:22.000Z",
+      "status": "verified",
+      "reason": "matched_instruction_and_vault_changes",
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      }
+    },
+    {
+      "signature": "gh66PTcb6q3emrqmALJQDUeK9ugqvEGScUfZfUMkJ2cBAjWvjWpDjcnVduUgBkipdwxro6FhTWTE9GMKKcmqcoQ",
+      "discoverySlot": 477880630,
+      "discoveryTime": "2026-12-05T18:37:22.000Z",
+      "status": "unavailable",
+      "reason": "rpc_response_error"
+    },
+    {
+      "signature": "21SX9gwwiW2Yh9Cri1Ln8MjasrGuabUezhFsQgDVn7tBHZoyTLLtpV674ndN5yF7VLNjE5ro9RrfUtyy5JXYHf26",
+      "discoverySlot": 477880629,
+      "discoveryTime": "2026-12-05T18:37:21.000Z",
+      "slot": 477880629,
+      "blockTime": "2026-12-05T18:37:21.000Z",
+      "status": "verified",
+      "reason": "matched_instruction_and_vault_changes",
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": 0,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      }
+    },
+    {
+      "signature": "SC7K3snt5gvWURyBdwkLe16YwRQo1EdPESMpnXEKmunX3kQk8ZD65NptrgL23A6JBh9JzSgdcnHuf9c7Syt5o3H",
+      "discoverySlot": 477880627,
+      "discoveryTime": "2026-12-05T18:37:21.000Z",
+      "status": "unavailable",
+      "reason": "rpc_response_error"
+    }
+  ],
+  "events": [
+    {
+      "signature": "4tprLbxFHxWd8DGeKyhV8m7DNXhhF56LkbyWkmaCK5ywSPKkJgUEZBPDE817ZtixL4HTvrvpj7wP7oTLxsKFRMdv",
+      "slot": 477880647,
+      "time": "2026-12-05T18:37:25.000Z",
+      "kind": "Swap",
+      "from": "SOL",
+      "to": "USDC",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "209500049147684",
+          "after": "209522291170399",
+          "delta": "22242022715"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "1445590833779",
+          "after": "1444342531693",
+          "delta": "-1248302086"
+        }
+      ],
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      },
+      "outflowShareBps": 8,
+      "explorer": "https://explorer.solana.com/tx/4tprLbxFHxWd8DGeKyhV8m7DNXhhF56LkbyWkmaCK5ywSPKkJgUEZBPDE817ZtixL4HTvrvpj7wP7oTLxsKFRMdv"
+    },
+    {
+      "signature": "3XPfWt8yhqenTqhWuaRAcnTt1bz9hLXoxpJibizyb4AnArX3ctsT5cWYfohD4EdKRyJ27d26BiD32H2FuCvb13SL",
+      "slot": 477880647,
+      "time": "2026-12-05T18:37:25.000Z",
+      "kind": "Swap",
+      "from": "SOL",
+      "to": "USDC",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "209466025550423",
+          "after": "209500049147684",
+          "delta": "34023597261"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "1447500493680",
+          "after": "1445590833779",
+          "delta": "-1909659901"
+        }
+      ],
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      },
+      "outflowShareBps": 13,
+      "explorer": "https://explorer.solana.com/tx/3XPfWt8yhqenTqhWuaRAcnTt1bz9hLXoxpJibizyb4AnArX3ctsT5cWYfohD4EdKRyJ27d26BiD32H2FuCvb13SL"
+    },
+    {
+      "signature": "2Fbr8Nfhp9aeo9XprSFytjpt3wRnBkuVUXYorgXHdooHLZQ2Abnds78P2BVF7SXMBqmL9H5euvhG1VFGED5jRLEH",
+      "slot": 477880647,
+      "time": "2026-12-05T18:37:25.000Z",
+      "kind": "Swap",
+      "from": "SOL",
+      "to": "USDC",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "209432185166548",
+          "after": "209466025550423",
+          "delta": "33840383875"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "1449400030554",
+          "after": "1447500493680",
+          "delta": "-1899536874"
+        }
+      ],
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      },
+      "outflowShareBps": 13,
+      "explorer": "https://explorer.solana.com/tx/2Fbr8Nfhp9aeo9XprSFytjpt3wRnBkuVUXYorgXHdooHLZQ2Abnds78P2BVF7SXMBqmL9H5euvhG1VFGED5jRLEH"
+    },
+    {
+      "signature": "2AYSXFGAnk8KC2nuk58PmyP7Edj8utgnjimz5cFrRGryLCv9PmGH2oJRX1zr5CyZLSRWbAigNtZPsPCcaaXTazpQ",
+      "slot": 477880632,
+      "time": "2026-12-05T18:37:22.000Z",
+      "kind": "Swap",
+      "from": "USDC",
+      "to": "SOL",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "209432506352388",
+          "after": "209432367079858",
+          "delta": "-139272530"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "1449381986486",
+          "after": "1449389810749",
+          "delta": "7824263"
+        }
+      ],
+      "instruction": {
+        "outerIndex": 3,
+        "innerIndex": 5,
+        "name": "swap",
+        "discriminator": "f8c69e91e17587c8"
+      },
+      "outflowShareBps": 0,
+      "explorer": "https://explorer.solana.com/tx/2AYSXFGAnk8KC2nuk58PmyP7Edj8utgnjimz5cFrRGryLCv9PmGH2oJRX1zr5CyZLSRWbAigNtZPsPCcaaXTazpQ"
+    },
+    {
+      "signature": "hKp3TraHBubBehgJK7CmRKpVec7xafW44NfBiCU7yRxPMaWpAHBvjD1NBqZiMDNYNdDh74Q2CrkQq1sJdGbtzgt",
+      "slot": 477880630,
+      "time": "2026-12-05T18:37:22.000Z",
+      "kind": "Swap",
+      "from": "USDC",
+      "to": "SOL",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "209448485325831",
+          "after": "209432506352388",
+          "delta": "-15978973443"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "1448484313567",
+          "after": "1449381986486",
+          "delta": "897672919"
+        }
+      ],
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": null,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      },
+      "outflowShareBps": 0,
+      "explorer": "https://explorer.solana.com/tx/hKp3TraHBubBehgJK7CmRKpVec7xafW44NfBiCU7yRxPMaWpAHBvjD1NBqZiMDNYNdDh74Q2CrkQq1sJdGbtzgt"
+    },
+    {
+      "signature": "21SX9gwwiW2Yh9Cri1Ln8MjasrGuabUezhFsQgDVn7tBHZoyTLLtpV674ndN5yF7VLNjE5ro9RrfUtyy5JXYHf26",
+      "slot": 477880629,
+      "time": "2026-12-05T18:37:21.000Z",
+      "kind": "Swap",
+      "from": "USDC",
+      "to": "SOL",
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "before": "209468967460464",
+          "after": "209453515945923",
+          "delta": "-15451514541"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "before": "1447333712515",
+          "after": "1448201708842",
+          "delta": "867996327"
+        }
+      ],
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": 0,
+        "name": "swap_v2",
+        "discriminator": "2b04ed0b1ac91e62"
+      },
+      "outflowShareBps": 0,
+      "explorer": "https://explorer.solana.com/tx/21SX9gwwiW2Yh9Cri1Ln8MjasrGuabUezhFsQgDVn7tBHZoyTLLtpV674ndN5yF7VLNjE5ro9RrfUtyy5JXYHf26"
+    }
+  ],
+  "net": [
+    {
+      "symbol": "SOL",
+      "decimals": 9,
+      "raw": "58536243337"
+    },
+    {
+      "symbol": "USDC",
+      "decimals": 6,
+      "raw": "-3284005352"
+    }
+  ],
+  "reserveSnapshot": {
+    "slot": 477880670,
+    "reserves": [
+      {
+        "symbol": "SOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "decimals": 9,
+        "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+        "raw": "209863382633786"
+      },
+      {
+        "symbol": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "decimals": 6,
+        "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+        "raw": "1425207899214"
+      }
+    ]
+  },
+  "lending": {
+    "market": "7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
+    "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+    "slot": 477880671,
+    "fractionBits": 60,
+    "reserves": [
+      {
+        "symbol": "SOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "decimals": 9,
+        "address": "d4A2prbA2whesmvHaL88BH6Ewn5N4bTSU2Ze8P6Bc4Q",
+        "updatedSlot": "477880668",
+        "availableRaw": "367114604040752",
+        "borrowedRaw": "2183433321713428",
+        "borrowedAmountSf": "2517327230478571719861615833332319",
+        "borrowedShareBps": 8560
+      },
+      {
+        "symbol": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "decimals": 6,
+        "address": "D6q6wuQSrifJKZYpR1M8R4YawnLDtDsMmWM1NbBmgJ59",
+        "updatedSlot": "477880627",
+        "availableRaw": "39351557493411",
+        "borrowedRaw": "119694298451945",
+        "borrowedAmountSf": "137998130664077828675101838751899",
+        "borrowedShareBps": 7525
+      }
+    ]
+  }
+}

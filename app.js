@@ -2,23 +2,23 @@ const modules = {
   terminal: ['Market terminal', 'Latest CoinGecko USD prices and 24-hour changes.'],
   rotation: ['Capital rotation', 'Sector classifications and deduplicated Solana swap history are required to measure net buying.'],
   flows: ['Flow explorer', 'Inspect finalized SOL and USDC swaps in a monitored Orca pool.'],
-  graph: ['Dependency graph', 'Follow the verified relationships from the Orca pool to its SOL and USDC reserves.'],
+  graph: ['Dependency graph', 'Follow the SOL and USDC mints from Orca’s vaults to Kamino’s lending reserves.'],
   cohorts: ['Wallet cohorts', 'Verified addresses and historical wallet activity are required to compare cohorts.'],
-  risk: ['Systemic risk', 'Inspect measured reserve exposure in the monitored pool.'],
+  risk: ['Systemic risk', 'Compare an observed Orca reserve draw with lending debt on the shared assets.'],
   radar: ['Risk radar', 'Verified historical observations are required to flag market anomalies.'],
   lab: ['Stress lab', 'Verified collateral, debt, and protocol thresholds are required to simulate liquidation exposure.'],
   liquidations: ['Liquidations', 'Protocol lending positions and current thresholds are required to identify liquidation eligibility.'],
   liquidity: ['Liquidity', 'Check the SOL and USDC balances of the verified Orca reserve accounts.'],
   stable: ['Stablecoins', 'The market feed includes the latest CoinGecko USDC price.'],
   rwa: ['Tokenized assets', 'A verified Solana asset registry and instrument-level prices are required to track tokenized assets.'],
-  replay: ['Market replay', 'Timestamped market and protocol snapshots are required to reconstruct earlier conditions.'],
+  replay: ['Market replay', 'Review the dated Orca sample and the outcomes for each candidate transaction.'],
   research: ['Research', 'Read the archived Orca investigation and inspect the calculations and evidence.'],
   investigation: ['Orca investigation', 'A reproducible record of finalized swaps and pool reserves.'],
   alerts: ['Alerts', 'Continuous data ingestion and a delivery service are required to run threshold alerts.'],
   developer: ['Developer', 'The market quotes endpoint serves USD prices and 24-hour changes for the terminal.']
 };
 const symbols = ['SOL','BTC','ETH','USDC','JUP','BONK'];
-const evidenceRoutes = new Set(['flows','graph','risk','liquidity','research','investigation']);
+const evidenceRoutes = new Set(['flows','graph','risk','liquidity','research','investigation','replay']);
 const state = {quotes:[], feed:'current',pending:false, failure:'', route:'', requestedAt:0};
 const quotesApi = '/api/market-quotes';
 const byId = id => document.getElementById(id);
