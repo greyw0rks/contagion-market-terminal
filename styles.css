@@ -103,6 +103,11 @@ td:not(:first-child){font-family:var(--mono);font-variant-numeric:tabular-nums}
 .evidence-swap .evidence-signature{font:12px var(--mono);overflow-wrap:anywhere}
 .research-panel .text-link{text-decoration:underline;text-underline-offset:3px}
 .evidence-swap .table-wrap{margin-top:10px}
+.evidence-swap p{overflow-wrap:anywhere}
+.scenario-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px;margin:16px 0}
+.scenario-controls label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;background:#f3f1f6;padding:12px;border-radius:12px;font-size:14px;font-weight:700}
+.scenario-controls input{grid-row:2;grid-column:1;width:100%;accent-color:#4e3c96}
+.scenario-controls output{grid-row:2;grid-column:2;font:700 12px var(--mono)}
 @media(max-width:650px){.evidence-heading .panel-heading{align-items:flex-start;flex-direction:column}.evidence-swap summary span{display:block;padding:4px 0 0 16px}}
 @media(max-width:970px){
   .masthead,main,.footer{width:calc(100% - 30px)}

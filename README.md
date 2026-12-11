@@ -25,3 +25,10 @@ The landing-page film uses a dated capture of real CoinGecko quotes. Music is â€
 
 - [Music source](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844)
 - [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+### Capital flow to risk
+
+- **Liquidity** attributes Orca increases and decreases to the instruction's position and position authority. The live view checks up to 12 pool signatures and uses a 15-minute finalized block-time window. The [dated LP report](evidence/orca-liquidity.json) includes audit outcomes and exact instruction transfers for additions and withdrawals. Whole-transaction vault changes can also include swaps and fees.
+- **Liquidations** reprices a targeted Kamino main-market watchlist using finalized reserve exchange rates, the accrued borrow-rate index, reserve oracle prices, and the market's default risk parameters. It covers SOL-only collateral, USDC-only debt, and elevation group zero. The [captured snapshot](evidence/kamino-risk.json) preserves inputs and exclusions. The watchlist is purposive and fixed between discovery runs.
+- **Cascade** iterates newly eligible obligations under a hypothetical SOL shock and sale feedback. It applies one modeled liquidation per sampled obligation, assumes the seized SOL is sold, and scales a linear impact proxy against the verified Orca USDC vault value. A threshold crossing measures estimated debt exposure. Execution, oracle transmission, tick-by-tick price impact, and multi-venue routing remain outside this model.
+- **API** serves finalized data at `GET /api/capital-risk` on Vercel. When finalized reads are unavailable, the UI uses timestamped evidence archives. The standalone build includes the same reports and scenario controls.

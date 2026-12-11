@@ -1,0 +1,3421 @@
+{
+  "capturedAt": "2026-12-11T09:27:59.509Z",
+  "pool": {
+    "name": "Orca SOL / USDC",
+    "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+    "program": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc"
+  },
+  "assets": [
+    {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9"
+    },
+    {
+      "symbol": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "decimals": 6,
+      "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Finalized Solana RPC Orca position histories"
+    },
+    {
+      "name": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "url": "https://huggingface.co/datasets/DataStore/orca-whirlpool-historical-data"
+    }
+  ],
+  "events": [
+    {
+      "signature": "3f6Cms7C4shSmVTbkRGRZdmtWD8yxUACDMBeSCUU9EZCv6dTn2KXefzANKrZwSJPDo9hdZrya7HzEaQB9dPFNhLp",
+      "slot": 480130115,
+      "time": "2026-12-11T08:10:10.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "Ho39AifKSwYtc25YVbzyr7F9WNdmLimtyfbjerxcYaWP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "218021474636828",
+          "after": "218101474636828",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1520601692291",
+          "after": "1525113520357",
+          "delta": "4511828066"
+        }
+      ]
+    },
+    {
+      "signature": "295nNSqKdRxoquXwkkjjtuQsHgQMHLYXruyGp5SKK2TD3R3gyKfHaNB9fEiKKnC6dadLPyMVYH2zpKG4DaMRVLpH",
+      "slot": 480129878,
+      "time": "2026-12-11T08:09:21.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "Ho39AifKSwYtc25YVbzyr7F9WNdmLimtyfbjerxcYaWP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "218719244969598",
+          "after": "218758932139236",
+          "delta": "39687169638"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1528496102953",
+          "after": "1530850708199",
+          "delta": "2354605246"
+        }
+      ]
+    },
+    {
+      "signature": "3iNj3s5wcq5QFbai7Q8CSTgDGvXp1FdVrmHMWjfXbTJ4Epwj9Qpj9Tvt1NRhbypm3jSqYVzwqR3GUrAPP2NZsDvk",
+      "slot": 480129829,
+      "time": "2026-12-11T08:09:10.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "Ho39AifKSwYtc25YVbzyr7F9WNdmLimtyfbjerxcYaWP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "218559247215189",
+          "after": "218639244969905",
+          "delta": "79997754716"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1519003578804",
+          "after": "1523749775992",
+          "delta": "4746197188"
+        }
+      ]
+    },
+    {
+      "signature": "3mpNZ3JqRuqzCp9TmDYKhVLcFJtVKc1pfWwMpcsx81j7578Y1rukeLK6GFpqadTqAX4ckEdcyCxG8aHec4PkjTEv",
+      "slot": 480129771,
+      "time": "2026-12-11T08:08:58.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "Ho39AifKSwYtc25YVbzyr7F9WNdmLimtyfbjerxcYaWP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "218486145773179",
+          "after": "218566145773179",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1504630448089",
+          "after": "1509294064150",
+          "delta": "4663616061"
+        }
+      ]
+    },
+    {
+      "signature": "4gXXnL3nHi2HTGQdmutXai3DzGRipdMoxr6yzuUaL76K15BpQS4iTDFqJ7nvycMKTJtpryYpmohJjx9yU2R5VkRf",
+      "slot": 480129698,
+      "time": "2026-12-11T08:08:42.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "Ho39AifKSwYtc25YVbzyr7F9WNdmLimtyfbjerxcYaWP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "218396711277457",
+          "after": "218476711277457",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1491438896200",
+          "after": "1496036050314",
+          "delta": "4597154114"
+        }
+      ]
+    },
+    {
+      "signature": "4oMpak47W7Y3ZYynViLY2yTLeAuoR3x3SwQURHckCjKXLeSZZEfdthHkg3GqNqLJnTY9SiLcEB8gWMTnbF9XcTso",
+      "slot": 480129668,
+      "time": "2026-12-11T08:08:36.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "Ho39AifKSwYtc25YVbzyr7F9WNdmLimtyfbjerxcYaWP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "218436838277674",
+          "after": "218516838277674",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1480122198034",
+          "after": "1484606529420",
+          "delta": "4484331386"
+        }
+      ]
+    },
+    {
+      "signature": "4XXYCyLGRt45A5yptsqS9gN3kuvjsF2QJPn8nrz5LvBC6HwfkXXKrfQf47K8GPRCT8daQdnCgmEgyWy7ggT12Bga",
+      "slot": 480129559,
+      "time": "2026-12-11T08:08:12.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "219610425303826",
+          "after": "219638989370186",
+          "delta": "28564066360"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1477450401444",
+          "after": "1479510289138",
+          "delta": "2059887694"
+        }
+      ]
+    },
+    {
+      "signature": "3r3nTKmhSDqrKMFa7juYUFJuqjDXMTeXpVxRB3dmJeRbE647YB4mieWBfGyPWNQK5g3q7SWz4enswZBoCCajkrud",
+      "slot": 480129521,
+      "time": "2026-12-11T08:08:04.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "219720016794300",
+          "after": "219800016794300",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1461123173420",
+          "after": "1466671504154",
+          "delta": "5548330734"
+        }
+      ]
+    },
+    {
+      "signature": "FprGJwatpKkcxKLeRUvZg3Yv7Bj9SdXgx4VkwDS9fJCxeFrPBCBWLgLqbpLkDgnkLZgmtmgEyEcvCux85kTTmWr",
+      "slot": 480129462,
+      "time": "2026-12-11T08:07:52.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "219717005602288",
+          "after": "219797005602288",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1451287175971",
+          "after": "1456747740530",
+          "delta": "5460564559"
+        }
+      ]
+    },
+    {
+      "signature": "3kNShHKEf44Gc1usYSKXMqDitLmT7xE2Ntk41a8Pa9uQwujc6QNmcJJbGW9M7ehBhqK2zN9MJGLAgG4DEMvytBGX",
+      "slot": 480129308,
+      "time": "2026-12-11T08:07:19.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220139826718011",
+          "after": "220219850405511",
+          "delta": "80023687500"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1418278400219",
+          "after": "1423183834540",
+          "delta": "4905434321"
+        }
+      ]
+    },
+    {
+      "signature": "aT9Tt7NzkcQUsGbhFiXSvLgtYid9YPMYAP8tnY3e2jBBbPHD7fWDBWXMb9LmJ9zeJznhJNatzbjPeaEKfFh2cPy",
+      "slot": 480129278,
+      "time": "2026-12-11T08:07:13.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220057346513563",
+          "after": "220137285310961",
+          "delta": "79938797398"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1413517596937",
+          "after": "1418420621170",
+          "delta": "4903024233"
+        }
+      ]
+    },
+    {
+      "signature": "3Ja7gKYMFLtgiVc2o4rptcpCfYLtXSof4Zuo75aFun2Eb4nJbgzp4KT62rB8VWg9szha87L5q83QPzxKMcbp1gCS",
+      "slot": 480129252,
+      "time": "2026-12-11T08:07:07.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "219985229705555",
+          "after": "220065229705555",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1408172193441",
+          "after": "1413070219732",
+          "delta": "4898026291"
+        }
+      ]
+    },
+    {
+      "signature": "4ZUK1339isHF7AnoiqN3d1BCS1R1Dezqf1Jdakpn42vy3khqD7WCPqvgLWdCDBiGjkWZ5QDEGu65qoKZj81qUJy2",
+      "slot": 480129232,
+      "time": "2026-12-11T08:07:03.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220132582009371",
+          "after": "220212654329048",
+          "delta": "80072319677"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1390616758128",
+          "after": "1395269622103",
+          "delta": "4652863975"
+        }
+      ]
+    },
+    {
+      "signature": "EEkCtrKDSGDwpvs2xyAGe6x7Ay6n98NrsgUm2fu4RLutw2xwdXowqumudD1X4yg3stuVKZpsAH1jWMBJyVfMqWq",
+      "slot": 480129156,
+      "time": "2026-12-11T08:06:46.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220044937443100",
+          "after": "220124937443100",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1386396582838",
+          "after": "1391053546708",
+          "delta": "4656963870"
+        }
+      ]
+    },
+    {
+      "signature": "3R3re3zbbYFfdyehhmRGwZGY7ZHYc4n5YkZgw8gZwaBnfJvftnHJjbVjsNi5PAKAeW7vK7sbHykJuEZkTU9fMMgc",
+      "slot": 480129103,
+      "time": "2026-12-11T08:06:35.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220061408389689",
+          "after": "220141372680877",
+          "delta": "79964291188"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1376377872089",
+          "after": "1380928071912",
+          "delta": "4550199823"
+        }
+      ]
+    },
+    {
+      "signature": "224dopSogWDR11vFiqnJPCibnCH97oSqDVva6p5wNyxe6avrtQH2rVEgnqDchFwZkjoN84DGaPhAsAA19daQHyGw",
+      "slot": 480129009,
+      "time": "2026-12-11T08:06:16.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220007627823415",
+          "after": "220087627823415",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1370367439174",
+          "after": "1374891325114",
+          "delta": "4523885940"
+        }
+      ]
+    },
+    {
+      "signature": "3GRF4QwfLHGrFPatqd2uVt8WrGwvqfim2Br1NQCgi8Wj71DnDHZYkkeXptukuzJLoFcewJKt9U3qdtUyd7ixjiKJ",
+      "slot": 480128919,
+      "time": "2026-12-11T08:05:57.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "2iauweihmMybboYkKWP6AhH41cF8vaR4ZDY4enNnjsWL",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "220037143936759",
+          "after": "220117180664492",
+          "delta": "80036727733"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1359698792106",
+          "after": "1364106386482",
+          "delta": "4407594376"
+        }
+      ]
+    },
+    {
+      "signature": "5TBFDVPv5kFEmGjUTyA682GRLPBjXM9iAb67j5JixgVhcTWgMwvqynd896e8eHhZRH1tU7vWFxAxarjKhriXmwpc",
+      "slot": 480100222,
+      "time": "2026-12-11T06:23:20.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217460100894578",
+          "after": "217529478552298",
+          "delta": "69377657720"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1586669220937",
+          "after": "1590714656864",
+          "delta": "4045435927"
+        }
+      ]
+    },
+    {
+      "signature": "4uJuvJYLmekFKeLKAUm95UKwdm4aYMU7inX7So9qE4MX6avR9uJm7V2P8W3Yi4SJhj8Jt2ryGbcjUatTNkQBqtr1",
+      "slot": 480100203,
+      "time": "2026-12-11T06:23:16.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217390831884660",
+          "after": "217460100894578",
+          "delta": "69269009918"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1582630120302",
+          "after": "1586669220937",
+          "delta": "4039100635"
+        }
+      ]
+    },
+    {
+      "signature": "5n2jya8HCn9b37iFKutEe3FGKjALwx4ts2qtM1EYLSqVUXkX2Q7pmT6fSED5QNsVUx5EvEZRbPxMsyyVwfcntUYD",
+      "slot": 480100176,
+      "time": "2026-12-11T06:23:10.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217310679715780",
+          "after": "217390679715780",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1577973916178",
+          "after": "1582638856924",
+          "delta": "4664940746"
+        }
+      ]
+    },
+    {
+      "signature": "4oaLPsLm9WGZDuqPaW8uTBEbym1ZWoQ3R8wFzKaXGmoMmLg12uqNHxWusD7nNok973uFmcrbQzC9RpRdn7Y1eUYN",
+      "slot": 480100167,
+      "time": "2026-12-11T06:23:09.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217230679715780",
+          "after": "217310679715780",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1573308975432",
+          "after": "1577973916178",
+          "delta": "4664940746"
+        }
+      ]
+    },
+    {
+      "signature": "664cpWPEz847U41kmVoM7Ks3dMgKABdLFkYb5W9GX9bBr4uRWvxeBLgp4iwf5HFByNkuHPskhsZBkbv8hRZWXDDW",
+      "slot": 480100087,
+      "time": "2026-12-11T06:22:51.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217105561726107",
+          "after": "217185560602561",
+          "delta": "79998876454"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1571201384210",
+          "after": "1575899555037",
+          "delta": "4698170827"
+        }
+      ]
+    },
+    {
+      "signature": "3MUFa5HmwxWSHP4SxnRbwY7gZHvcb8rgYo5cZaVuDqyX1ndxCBYKmwYvVQoentzHivecxQYYvCNAkHRzAC1nxQvb",
+      "slot": 480100085,
+      "time": "2026-12-11T06:22:51.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217025579912038",
+          "after": "217105561726107",
+          "delta": "79981814069"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1566504215422",
+          "after": "1571201384210",
+          "delta": "4697168788"
+        }
+      ]
+    },
+    {
+      "signature": "63gmdPgvX9bt6CZ4RQj2aefjWKT1KEtG55RK5GGjFPK93B1NJAP18UhqCMfoXeyEhYjYGxmc5cRLfLM3Tt3meTXJ",
+      "slot": 480099902,
+      "time": "2026-12-11T06:22:11.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217014614330744",
+          "after": "217094646121870",
+          "delta": "80031791126"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1555322595299",
+          "after": "1559936847280",
+          "delta": "4614251981"
+        }
+      ]
+    },
+    {
+      "signature": "21KhjiUBXSqZiteBC2iSPbU5GJgjz5996HWSWzhi3FyNphXtPSJc9EJBFr6czPbkSkGGZqjBnKLNY91xVaMxa46g",
+      "slot": 480099445,
+      "time": "2026-12-11T06:20:32.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "217798109611632",
+          "after": "217878138099433",
+          "delta": "80028487801"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1505561638215",
+          "after": "1509599624652",
+          "delta": "4037986437"
+        }
+      ]
+    },
+    {
+      "signature": "2ShATNRDJdfsSQLRFUEXZEqmu1iKsofPyGNBcEaU5ybZcwhZZveCEbvtFVp7mtRvhWRHumg7teQnAQL2sb5VmLtj",
+      "slot": 480097958,
+      "time": "2026-12-11T06:15:12.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "216547741419478",
+          "after": "216627741418680",
+          "delta": "79999999202"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1550113602919",
+          "after": "1554926516176",
+          "delta": "4812913257"
+        }
+      ]
+    },
+    {
+      "signature": "4674JZiE8MbseduaXFmPxK4CfF95h2QWh4Rq9YsryCVp2D5pJGd7RFeWE5acVT1cWes1n9xFGJsqxXkkjqNup5Wi",
+      "slot": 480097796,
+      "time": "2026-12-11T06:14:37.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "216680480764238",
+          "after": "216760440354942",
+          "delta": "79959590704"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1533247323099",
+          "after": "1537889881306",
+          "delta": "4642558207"
+        }
+      ]
+    },
+    {
+      "signature": "5GAQNXXaooyWPRmySosGL1AEmYKX9RJeSmkFRJ6efjNLtyyhssSiJqwxengtKHBMPmutKJAJaF3rA6Px3xuc4qZg",
+      "slot": 480097593,
+      "time": "2026-12-11T06:13:53.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "216506721921129",
+          "after": "216586721921129",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1524194218461",
+          "after": "1528779136867",
+          "delta": "4584918406"
+        }
+      ]
+    },
+    {
+      "signature": "2XDbHPReFb7ZDGRuVBzZT9NMFSUos8kYdWbjfccguwcNZHB5FYPJa4dnKzJnKBFjKm9wty5UUUctwgC1QLXtLrqX",
+      "slot": 480097564,
+      "time": "2026-12-11T06:13:47.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9xGQkkRXSPktREQQ5kmVrFzTFH1xWtu5iwj6iL9w7QuW",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "216439820626623",
+          "after": "216519806546461",
+          "delta": "79985919838"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1518868750631",
+          "after": "1523442548515",
+          "delta": "4573797884"
+        }
+      ]
+    },
+    {
+      "signature": "2LheKp6rCRxk57N8zWxALrPub3LCnGfYLjZ3Cb7WvkfW8q1KFHpp6cgf5t1T6kQABDzdi2hLFV5tXoYpAPiamrRi",
+      "slot": 480057218,
+      "time": "2026-12-11T03:49:32.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214432524095783",
+          "after": "214512524095783",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1705459528200",
+          "after": "1710178610271",
+          "delta": "4719082071"
+        }
+      ]
+    },
+    {
+      "signature": "4Ge3YBMD6T4XcHo9YuGMy7WkqYQQ1LSUKofZTmPBhSrUPqbQLoxYNiA3VdyywNWSS3fTqcHEzBSgcYXvjdSMBoAS",
+      "slot": 480057196,
+      "time": "2026-12-11T03:49:27.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214352524171645",
+          "after": "214432524095783",
+          "delta": "79999924138"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1700740450604",
+          "after": "1705459528200",
+          "delta": "4719077596"
+        }
+      ]
+    },
+    {
+      "signature": "5bmvT21f6co82JqJxkh1XoJFAJ59f9TR4QxWuM912rVN8dZHgNqYa2jGiKqwPXTFGpq9MECsg5ExGhMBenXNDiaa",
+      "slot": 480057140,
+      "time": "2026-12-11T03:49:16.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214271832183588",
+          "after": "214351829457430",
+          "delta": "79997273842"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1696059510607",
+          "after": "1700778893438",
+          "delta": "4719382831"
+        }
+      ]
+    },
+    {
+      "signature": "5jhsqjKU3kz8arix1JdxPLSBaLrjd2BSGwXb5hYC59XGB2ESrt3VVts2TeGZ387p5zKoTh5ptDPZr1ZKaN3vzBeA",
+      "slot": 480057075,
+      "time": "2026-12-11T03:49:01.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214288918872796",
+          "after": "214368918872796",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1685838458900",
+          "after": "1690490606921",
+          "delta": "4652148021"
+        }
+      ]
+    },
+    {
+      "signature": "2NY4Bww4hpKgL6TdPQdMZr1QWZSdHH53m3Nsij1Q7FVSoHWF94pwfqY4yd2myepEBWYVC1mLtxLaxdVQUtGnbNL5",
+      "slot": 480057029,
+      "time": "2026-12-11T03:48:51.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214132575908705",
+          "after": "214212575908705",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1676324187195",
+          "after": "1680973769536",
+          "delta": "4649582341"
+        }
+      ]
+    },
+    {
+      "signature": "4YuMnVTKa5ALNKD4eF9oYTncn7W7gXXVCiv7xn5qebp13pPAjk1j7G2NFAPMX2ib2Twwiohsm4KiykSCPYDpazHG",
+      "slot": 480056994,
+      "time": "2026-12-11T03:48:43.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214153682776958",
+          "after": "214233682776958",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1665896934921",
+          "after": "1670475871840",
+          "delta": "4578936919"
+        }
+      ]
+    },
+    {
+      "signature": "5PT1BkUepB55cMypMaTtWVzcSHz4ybw8vyn65C4NUGVPjJpFGgUXDE6cmBTeWtmsESLkarTWSj5VnZchZDymhDLF",
+      "slot": 480056973,
+      "time": "2026-12-11T03:48:39.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214137068748942",
+          "after": "214217067777903",
+          "delta": "79999028961"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1657695032167",
+          "after": "1662229914654",
+          "delta": "4534882487"
+        }
+      ]
+    },
+    {
+      "signature": "3EQxy5BBo51bd7btT6kn8FZhDnEtjpY18fzitaqWVhDDv4RnGcBfmVAxZf973gg7Acu7kaYqNLDNbx96hbYJfpGX",
+      "slot": 480056937,
+      "time": "2026-12-11T03:48:32.000Z",
+      "kind": "Liquidity added",
+      "authority": "HdHZe1MvhGSDQ32BBc6AimGpCtGjhb7295akaPVckQ3s",
+      "position": "9u5oU2jPK9fyLFfTG4STGcNm7ihHbntve2f9YzKjYzKb",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 4,
+        "innerIndex": null,
+        "name": "increase_liquidity",
+        "discriminator": "2e9cf3760dcdfbb2"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "8VF3onFRqrzwjT1hEBLRvK2En8bwgh13TDMzYM1RgXad",
+          "before": "214043932472605",
+          "after": "214123932472605",
+          "delta": "80000000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3Tcxq2LdkCVveoTiMVDzGUe9idGDcoqrD6wgykr3QJmD",
+          "before": "1653910283549",
+          "after": "1658454355473",
+          "delta": "4544071924"
+        }
+      ]
+    },
+    {
+      "signature": "2i9jd7viojQLsM2U9vAGHktry3J1tWKEZeh1UQoL3BhRn8tN9eBgfuHrPiqCzHPRuboYFtpwNM9m3LYktqtj5Sbu",
+      "slot": 479131592,
+      "time": "2026-12-08T20:46:00.000Z",
+      "kind": "Liquidity added",
+      "authority": "9z4rZ1hjspAXHkG8CSTXqAUk22kv19noDf7rvdTa5WHJ",
+      "position": "HpwXk8gBXYtVFvs7SCsq4t2uL4dxW3ZZKdhcHibzq1ff",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 3,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "DKNNsNJQ3cfthjHZJBK9UDRgs216R4Vz2Qrx3bq2RWUt",
+          "before": "204591682419607",
+          "after": "204614296401746",
+          "delta": "22613982139"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "6RxrMAjyMf4vwJpuoJ6HG62sUNJDZyEtp3ACJU5VMcY3",
+          "before": "2260611515837",
+          "after": "2273669261057",
+          "delta": "13057745220"
+        }
+      ]
+    },
+    {
+      "signature": "4MmikzKFqFwnvZ7noHhSCnHssFXYhPHWwW2mDFbMKkv6PQ7Ss7ANsRqr1mL4e9hGuPs8pD9ASEaqRDWrQVMTgR8",
+      "slot": 479131448,
+      "time": "2026-12-08T20:45:29.000Z",
+      "kind": "Liquidity added",
+      "authority": "9z4rZ1hjspAXHkG8CSTXqAUk22kv19noDf7rvdTa5WHJ",
+      "position": "HpwXk8gBXYtVFvs7SCsq4t2uL4dxW3ZZKdhcHibzq1ff",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "4zjqN7dvgZS2hcSKEqtDHtQgZAAstdGmCvr53QgviJaJ",
+          "before": "204728632688981",
+          "after": "204762050940710",
+          "delta": "33418251729"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "6RxrMAjyMf4vwJpuoJ6HG62sUNJDZyEtp3ACJU5VMcY3",
+          "before": "2241792555966",
+          "after": "2261157827960",
+          "delta": "19365271994"
+        }
+      ]
+    },
+    {
+      "signature": "5SqabudJb5QzXC7RPnVo3EPx7eW7g2ysdma9zcS2ZvgjVaAkHqBx83tBHA5EqVMuhw8g13pF2DhE9nt1NRcdmDpr",
+      "slot": 479131041,
+      "time": "2026-12-08T20:44:01.000Z",
+      "kind": "Liquidity added",
+      "authority": "9z4rZ1hjspAXHkG8CSTXqAUk22kv19noDf7rvdTa5WHJ",
+      "position": "HpwXk8gBXYtVFvs7SCsq4t2uL4dxW3ZZKdhcHibzq1ff",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 6,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "E3FhfP6H3fJvYYbsCmjP9eXR1MpkYUNCJMPrKk8Sx7PR",
+          "before": "203644270357085",
+          "after": "203761134941912",
+          "delta": "116864584827"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "6RxrMAjyMf4vwJpuoJ6HG62sUNJDZyEtp3ACJU5VMcY3",
+          "before": "2191528410590",
+          "after": "2298942595618",
+          "delta": "107414185028"
+        }
+      ]
+    },
+    {
+      "signature": "2yJpj2PVbCrXzyuoiWYtYWsfL6tGqG1uP4vaxCxfdTvyP9hPdWeUSsPYQSfVieYHAVQjBEYrggz5LSHvtLNBgJoY",
+      "slot": 479127632,
+      "time": "2026-12-08T20:31:52.000Z",
+      "kind": "Liquidity added",
+      "authority": "9z4rZ1hjspAXHkG8CSTXqAUk22kv19noDf7rvdTa5WHJ",
+      "position": "7jZtdWvDPyFQDKuuB6vzWMg4NknYR5tyaJg1sdR2cuai",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 6,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "7oy8iHk2zMj6isAjT47ogoARJ2gLpvMhAnJ9kJsxPGed",
+          "before": "201361772662795",
+          "after": "203772652662795",
+          "delta": "2410880000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "6RxrMAjyMf4vwJpuoJ6HG62sUNJDZyEtp3ACJU5VMcY3",
+          "before": "2185257593636",
+          "after": "2185257593636",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "5JtgZ42qtBvaFjgzxnWiknd9YGSWo6Ue6Mnk5kxtHyJFCuFUyCpje76MK2fHndNCMcvD8FSq7t3jQjYTw9SyncXh",
+      "slot": 466177561,
+      "time": "2026-11-06T16:31:32.000Z",
+      "kind": "Liquidity added",
+      "authority": "AjyNtis8vj7zyc1VzqZiWq4rckcZAg4vvMLEsPJccV6h",
+      "position": "B2eFFSb8zHqGBywFZJMcnAy7Bn41QS8XuAGbB6YhazpR",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 8,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "5VeEtMFstckhYVHL3zV9fgh9DnJTy5EBPaXDDa3LEE8N",
+          "before": "233529875742851",
+          "after": "233623188087134",
+          "delta": "57972724280"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3h9VDP7NdnchhQ3FZN38yDyitXWvVmSNVyBDKDXbTq56",
+          "before": "4735256849801",
+          "after": "4735240843381",
+          "delta": "3183693364"
+        }
+      ]
+    },
+    {
+      "signature": "c9T1273HMrwn8uWuNjQJAZ5TLTPPjFEzQic1bvT1dxkvDb1pGJaAwwfuzJvSs1SrodXGBdzpBkRUVXH9EHMQTQK",
+      "slot": 460360740,
+      "time": "2026-10-23T07:38:24.000Z",
+      "kind": "Liquidity added",
+      "authority": "42b9Q6o6a5Rcf8N743tH5NeEEYmZtz1uSgfjMUFxpuwX",
+      "position": "F1S8gqtmNJJvMPdDpcjRnNueYD7E9zKRYFtgPsJPiEhQ",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 7,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "HUi1mMwYbvKu1HqLReWnTEG7prxc2TuQpbwpAim1jLDY",
+          "before": "203099948221322",
+          "after": "206637479551552",
+          "delta": "3537531330230"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "86nnkuchTzAeTrMjA3CZhTNfjqUjJewpgYCBxPCHNYuT",
+          "before": "8292748042276",
+          "after": "8294801771954",
+          "delta": "2053729678"
+        }
+      ]
+    },
+    {
+      "signature": "57LP8Kvg8f6HEKCdvHpF9AgCrjwciTG1px8GzFWwnZKdog51JJc9jgnUo7Bm1uu3MgdRDm9SHmF8x8qVcJCPPR6G",
+      "slot": 451012843,
+      "time": "2026-09-27T13:39:06.000Z",
+      "kind": "Liquidity added",
+      "authority": "AjyNtis8vj7zyc1VzqZiWq4rckcZAg4vvMLEsPJccV6h",
+      "position": "AMAhAkrN3KqFk3Cn7QCdB93u25Tuaid1LjtVDE8T7bns",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 9,
+        "innerIndex": null,
+        "name": "increase_liquidity_by_token_amounts_v2",
+        "discriminator": "effb097cd2c6352b"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "57bnAMCamhuLcAoPv5FGA4bx8mayurDWf1DxoTcSv8ai",
+          "before": "120403946135640",
+          "after": "120238070134298",
+          "delta": "3873465026092"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3h9VDP7NdnchhQ3FZN38yDyitXWvVmSNVyBDKDXbTq56",
+          "before": "14909812798125",
+          "after": "15906508254431",
+          "delta": "499026456306"
+        }
+      ]
+    },
+    {
+      "signature": "37wDS8DdncFxmQCkyiyPFXHKVFSijDn8Mg2EHojmYF14hoMriUsBKsKMvRL3zGJ2n8Hva2WcFK6AksW8dT1zW5ps",
+      "slot": 425532196,
+      "time": "2026-06-10T10:59:16.000Z",
+      "kind": "Liquidity removed",
+      "authority": "3fp2QbwebiocV5dTGZDFN7HAJAcQH6RZrxcryv5fXGwc",
+      "position": "4S2MpnFfdJiRnoBeECodegRMBkuCnFfG22KtPnEXWegt",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "HKSjoRDRqJGyvsJnnVSxZWgfXtckxym4VvPM7zSim4Sb",
+          "before": "293360142244969",
+          "after": "293247724683246",
+          "delta": "-112270769458"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "Bg6e47jQC2nVhXy4JFsSKr6cDmVsEFFP58StpXXaMP9d",
+          "before": "3060575158558",
+          "after": "3060565457868",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "5H4B6P9UkYgnytzUmS3x4RXZZayqAFeGjMt2hWxmWffN7WQyBadtxN4BFJWRfDNqdJL37dwE5tFdt7z4CtzMkDVp",
+      "slot": 425529922,
+      "time": "2026-06-10T10:44:09.000Z",
+      "kind": "Liquidity removed",
+      "authority": "9Syd8FLfxSxNVC1dcmnk2QqUDiL76NDPsrKJE92y1nqy",
+      "position": "7UYrQuJCH5EGaz8e594zCEf5KAsVNM9TPsqKsasMuk3h",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "47WZar3NjTVkWWr7bzsCVZXfwVtSJ76NX3xz1gjEgoAR",
+          "before": "295714091354746",
+          "after": "295714076022217",
+          "delta": "-15332519"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "Duiokw9yB21HiCfcCPenhi7fUGXqei9K6Kk1LGpj3bMv",
+          "before": "2910764599415",
+          "after": "2910764140147",
+          "delta": "-459268"
+        }
+      ]
+    },
+    {
+      "signature": "3ETE9EUMu2fhD1rFgfCEaHR6aCdPg4wGaBDqc3PGTeGkBNzJMRCEk3MfcVAzMud8W9qoVpkGtqNSNF2K2rjwhsQr",
+      "slot": 425527393,
+      "time": "2026-06-10T10:27:27.000Z",
+      "kind": "Liquidity removed",
+      "authority": "GY9BjuEFjfGZ7AZpztMCFqiz9rfXvkLUT8yNcjXQ3pDj",
+      "position": "7i1pGxLsj5Pi19tqprvEGz5hcrUfbrmhXqdUUn3YiggX",
+      "transactionSigner": false,
+      "instruction": {
+        "outerIndex": 1,
+        "innerIndex": 0,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "4J9kciw7q25MwsufhdTAdaqP1snb2VX7E9k7VTs1nC3e",
+          "before": "296054537284168",
+          "after": "296054537283956",
+          "delta": "0"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "F8Zj8ygkpVmLXcscwt4ezcvMLzZpz9e7snUKCfqGu9vU",
+          "before": "2871820128529",
+          "after": "2871820028283",
+          "delta": "-100198"
+        }
+      ]
+    },
+    {
+      "signature": "3gqUUK3LHCKqbGoUQVwC8HdGRV2iSp4GHFtq8133gC79HSL22Yz2qQh4y7zE5XCpxNbtuwQm1aTsbHxC3ucC1JYL",
+      "slot": 425527354,
+      "time": "2026-06-10T10:27:11.000Z",
+      "kind": "Liquidity removed",
+      "authority": "9Syd8FLfxSxNVC1dcmnk2QqUDiL76NDPsrKJE92y1nqy",
+      "position": "7UYrQuJCH5EGaz8e594zCEf5KAsVNM9TPsqKsasMuk3h",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "47WZar3NjTVkWWr7bzsCVZXfwVtSJ76NX3xz1gjEgoAR",
+          "before": "296771761694081",
+          "after": "296771654761005",
+          "delta": "-106933022"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "Duiokw9yB21HiCfcCPenhi7fUGXqei9K6Kk1LGpj3bMv",
+          "before": "2826333903907",
+          "after": "2826330717260",
+          "delta": "-3186641"
+        }
+      ]
+    },
+    {
+      "signature": "9uX7CXYcDhG26JYDYfmacK1Pcp5asQcwKxR5Qt5rRG8YPXrM8Rd8mDWKW488QyvkvRyR7i9Fuhxizfhcz7s88QS",
+      "slot": 425526090,
+      "time": "2026-06-10T10:18:50.000Z",
+      "kind": "Liquidity removed",
+      "authority": "GY9BjuEFjfGZ7AZpztMCFqiz9rfXvkLUT8yNcjXQ3pDj",
+      "position": "BLQg2h9JC2sisDg4W2NmnwH9cyZt9tPXxGGQadKRqiNF",
+      "transactionSigner": false,
+      "instruction": {
+        "outerIndex": 1,
+        "innerIndex": 0,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "4J9kciw7q25MwsufhdTAdaqP1snb2VX7E9k7VTs1nC3e",
+          "before": "294228233343079",
+          "after": "294228233343079",
+          "delta": "-1579450"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "F8Zj8ygkpVmLXcscwt4ezcvMLzZpz9e7snUKCfqGu9vU",
+          "before": "2706450196378",
+          "after": "2706450196375",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "9uX7CXYcDhG26JYDYfmacK1Pcp5asQcwKxR5Qt5rRG8YPXrM8Rd8mDWKW488QyvkvRyR7i9Fuhxizfhcz7s88QS",
+      "slot": 425526090,
+      "time": "2026-06-10T10:18:50.000Z",
+      "kind": "Liquidity added",
+      "authority": "GY9BjuEFjfGZ7AZpztMCFqiz9rfXvkLUT8yNcjXQ3pDj",
+      "position": "7i1pGxLsj5Pi19tqprvEGz5hcrUfbrmhXqdUUn3YiggX",
+      "transactionSigner": false,
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": 13,
+        "name": "increase_liquidity_v2",
+        "discriminator": "851d59df45eeb00a"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "4J9kciw7q25MwsufhdTAdaqP1snb2VX7E9k7VTs1nC3e",
+          "before": "294228233343079",
+          "after": "294228233343079",
+          "delta": "1580053"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "F8Zj8ygkpVmLXcscwt4ezcvMLzZpz9e7snUKCfqGu9vU",
+          "before": "2706450196378",
+          "after": "2706450196375",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "aJw3eoJenFEkJJRTxfQRtsTFpoaikYxSipJ8xB7waXcrZJ7SGRCUepH5SLaTo3KHSQCf4J1pUwErshgumifQyRb",
+      "slot": 425525806,
+      "time": "2026-06-10T10:16:59.000Z",
+      "kind": "Liquidity removed",
+      "authority": "3HtvC35XD2HEq1x3eNhDARwL7KTfBFePkykTrD4b7HEr",
+      "position": "73CBFNhJ6ytgNUzJXs4VqXNPDscWooaBDRHPpic1x5Aq",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "D12nhnGJhhN2why9mmwNftAPqcAJ7S6MwCwPdjBiAftc",
+          "before": "293196389670536",
+          "after": "293193293994362",
+          "delta": "-3095361177"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "8oYRQybMw44kHm1FBiddC9TTxghG5hDZDMbrzAnn83TK",
+          "before": "2771970886764",
+          "after": "2771970868185",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "4rX66umjb2u8KBMi7hKnWjLijNU3wfBu8Kb1FJ8ZCBSoQTkpkWvhVsBxP5qZ4LK8ckVie1MeMQK5Fm3Cwkc9D9T3",
+      "slot": 425525643,
+      "time": "2026-06-10T10:15:53.000Z",
+      "kind": "Liquidity removed",
+      "authority": "3HtvC35XD2HEq1x3eNhDARwL7KTfBFePkykTrD4b7HEr",
+      "position": "4Q8eAU7Ri7TTNmeyhqxvBpHS9s26wG5VB6fjvBo6e5tP",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "Gj84H17Y76avRdTDLrSn887xsdsoCmwjn2HanSTRHFP2",
+          "before": "293161351210299",
+          "after": "293158075560109",
+          "delta": "-3275650190"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "8oYRQybMw44kHm1FBiddC9TTxghG5hDZDMbrzAnn83TK",
+          "before": "2774382634598",
+          "after": "2774382634598",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "27qzHPi6EcrQEPTeTnhAkYKZ8iEEe8sFdvTaaHEXppmamSpFo36aWkvYtzu5k8kxhLWsSHRrZScT7W7U5FqKe13i",
+      "slot": 425522715,
+      "time": "2026-06-10T09:56:33.000Z",
+      "kind": "Liquidity removed",
+      "authority": "Fa5KEs98x3YExuv33U7eGmVUDEPwxq1YQpYt24gBPawg",
+      "position": "Hh2TTJMcDyzRsf6w1T4PN1bbR9Tu9DRUaZz4wp6sBvpN",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "GRTMsJs8chV3hUq9wmnMMSbGvqqckfC8TabtH9RTqjZb",
+          "before": "290128946077460",
+          "after": "290072008789835",
+          "delta": "-56937287625"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "DC61cLMk21Wo8wdjYVJorPmdxz32Xv1NF7fS9kNnqoqm",
+          "before": "2935970084283",
+          "after": "2935970084283",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "3UfWQ82CUVoJTvJzAE3QCDZmygZC3n3wZbEpEXDCWPWsidhxaNs5eYDEjU3qM2gz9skRBANc5RfPU2ahwbkNsvPU",
+      "slot": 425522592,
+      "time": "2026-06-10T09:55:43.000Z",
+      "kind": "Liquidity removed",
+      "authority": "96Nb3cW6oDm2APnoBePQxJ6iS7vPg1kzuNqvzx4Ne7QX",
+      "position": "2zLXJMcBGgXTC4Txr5XNWUqiBTQnjWyEH8fMRhUGwUxQ",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "2hN5HHWBaMLzsdP43b4KuK3MppeCfE26VUAgXSR9Fkfg",
+          "before": "291240746351231",
+          "after": "291185916319765",
+          "delta": "-54830031466"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "gZSVVrE6idcLDyVymWwDGyD6ALsWXkxKrDCYxwsaDts",
+          "before": "2868745859570",
+          "after": "2868745859570",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "2MKwk9HEu3ohy97dH4XPEUDTwQdVF9XFdybmZVptXnhH3NCeAGAdgLPQK3LPBvMCHaW3iDE5oqNjWkB1xmvuGXCW",
+      "slot": 425522504,
+      "time": "2026-06-10T09:55:09.000Z",
+      "kind": "Liquidity removed",
+      "authority": "96Nb3cW6oDm2APnoBePQxJ6iS7vPg1kzuNqvzx4Ne7QX",
+      "position": "CwUdD4jyFMm8AGa4RYrWpcykDMXGAizBSPFdkm3QE89V",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "4fhgpnw819UwkQVdrR3BaPumPu83SUupFc7PSzSbU9jf",
+          "before": "291483609331620",
+          "after": "291387109331620",
+          "delta": "-96500000000"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "gZSVVrE6idcLDyVymWwDGyD6ALsWXkxKrDCYxwsaDts",
+          "before": "2859450893292",
+          "after": "2859450893292",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "3JuozbXLPzHyjZVkLGXvWfDqVm7tdrbY79tLYLhka6iKZNZ5pQTSfJG3k6k9zZTt6iWamnRfQDahmYWyuSdas3AH",
+      "slot": 425522217,
+      "time": "2026-06-10T09:53:15.000Z",
+      "kind": "Liquidity removed",
+      "authority": "2DXG4QqAS7MmhxZhTkZGpTbjvuR9eqsg7H58MfFMbV9f",
+      "position": "BW2Fb6VBAiwhMGy5BdZ7tEqep3xG7sFdumkDRcyH3Q4N",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "2K6TkzffRZBRS2AkkwQTxMWEYy7s94cdNfJohi1ZPNu9",
+          "before": "292254354929712",
+          "after": "292254327679559",
+          "delta": "-27208345"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "CobUu4arvgmGMSGxXUnMufk4MtNBAwYSo4ctmkTjcm1X",
+          "before": "2810552651793",
+          "after": "2810552649362",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "4fwo2eZSYRT51d9sxJzFUmTNqX6t6KkMG1dob5EfhUyQdxmB7Z1WXJmyuv4tSfg7BUbTyi2JCCuBfwRUaRxcyNnP",
+      "slot": 425522075,
+      "time": "2026-06-10T09:52:18.000Z",
+      "kind": "Liquidity removed",
+      "authority": "24vzkUUwFdaKxP29Dt4vPcZQNQzQQva1Nm51oXsFMGMi",
+      "position": "79bj396cm74gU32zzGM8s4cU5NhaGYgRqxHvf82WegQk",
+      "transactionSigner": false,
+      "instruction": {
+        "outerIndex": 1,
+        "innerIndex": 0,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "EEz7gjXUBv4bhojCnp2dnWSx8TuRWxE6QAbmZx3DgQsH",
+          "before": "291284455249201",
+          "after": "291284455249201",
+          "delta": "-1563719"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "EDQNZoq1G1w8sqCHN9KBs3w4GnCkrruRHZPcqkabw5ju",
+          "before": "2872103936207",
+          "after": "2872103936207",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "4fwo2eZSYRT51d9sxJzFUmTNqX6t6KkMG1dob5EfhUyQdxmB7Z1WXJmyuv4tSfg7BUbTyi2JCCuBfwRUaRxcyNnP",
+      "slot": 425522075,
+      "time": "2026-06-10T09:52:18.000Z",
+      "kind": "Liquidity added",
+      "authority": "24vzkUUwFdaKxP29Dt4vPcZQNQzQQva1Nm51oXsFMGMi",
+      "position": "CBMDi3HVzo4zE6ivofpXyDVFLD3xX2eXSjgny4srjGtd",
+      "transactionSigner": false,
+      "instruction": {
+        "outerIndex": 2,
+        "innerIndex": 13,
+        "name": "increase_liquidity_v2",
+        "discriminator": "851d59df45eeb00a"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "EEz7gjXUBv4bhojCnp2dnWSx8TuRWxE6QAbmZx3DgQsH",
+          "before": "291284455249201",
+          "after": "291284455249201",
+          "delta": "1564263"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "EDQNZoq1G1w8sqCHN9KBs3w4GnCkrruRHZPcqkabw5ju",
+          "before": "2872103936207",
+          "after": "2872103936207",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "2Kqko7wbqfHhuQRfWTNaZtL5pw49C88WbwXHqQzuhsLwjjm66shM1okC8LC6o6FUoM3aVQ1jhZNFAu43BXqe9Wyx",
+      "slot": 425522064,
+      "time": "2026-06-10T09:52:14.000Z",
+      "kind": "Liquidity removed",
+      "authority": "2vd9om6j5oQReGYtFVC1HpBCPnkSSCysHMY9Mv31ezsU",
+      "position": "CGLQ6yZkv8gYH7AfrtLQZLV4LD5atyMJUk2tbaJa7dRS",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "5Db5nCkHcVZU9f2CmfqJxcoe4CKrnhhEuGdtkqaDG2pW",
+          "before": "290883249482954",
+          "after": "290881190240978",
+          "delta": "-2058677726"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "HVbEjwdbwokqsubpJXNVxCQFPjrfesYyKpX7Gw9e1EKD",
+          "before": "2897711920454",
+          "after": "2897711880392",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "4gCSYaQUi67m2dsvFCgcx6shmPm7nEzhiexFCsaYieisUY8MMGvAvwpVKPimuYnmrtHZsAqG2mkHsw7wJ7HNrget",
+      "slot": 425521710,
+      "time": "2026-06-10T09:49:52.000Z",
+      "kind": "Liquidity removed",
+      "authority": "Cr53wWcfpwGJeAjdLomfmjHZokgGKhQjbA7Sp2EKGdDm",
+      "position": "Cz2LW3KM1PoGX4XJmBNY5DAPfMJEwnVNxw8RGvESVuiD",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "9Btp4KewG9gfsfShR4bgbZUmfQBBdPBXvyjyUGwg2Hru",
+          "before": "293155715550825",
+          "after": "293140629946528",
+          "delta": "-14999999999"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "3D36mYsmM94MwvZ8psGpJgRHUPZmPjYLpcKd6zL2GohN",
+          "before": "2754342256232",
+          "after": "2754336706345",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "8JS3YCFMQg1pyUeXKZEHw5Zrg6gzji8oKfMoZ4JBXm6EH25aSfTGTnAEDgRQVC8PMYF8Pr3P92Nz7HPPpaK3eqa",
+      "slot": 425521415,
+      "time": "2026-06-10T09:47:55.000Z",
+      "kind": "Liquidity removed",
+      "authority": "E1CNuXhQTHdnTuzYxQWfAP3hzivSVwQSkjdzmwszVku1",
+      "position": "HFqRsn4PNgLfTMH8QgEpcYtdT3orT5pr9Lt156fRJqM1",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "9Lb1T3prejGV4tMcMkNbm7ohxwk8hneH1ycHZ5wfKXFv",
+          "before": "292681028031667",
+          "after": "292678128614658",
+          "delta": "-2891139428"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "4kSjL8y4yE5W4ZcedLk6Ksd2UrwkbAM6CX83QXNfhBms",
+          "before": "2784111334985",
+          "after": "2784110808407",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "3mcMjAdzzgKJJETtZtN9cf4ziFk4psTpPks74op7ig8kFM8YETR7hG6FFG8QZZN7nZaUrFSBpUG5faVbKzzPd53X",
+      "slot": 425521036,
+      "time": "2026-06-10T09:45:26.000Z",
+      "kind": "Liquidity removed",
+      "authority": "H8Wqmtzj2u4pxoGSaQVm72xk551zQ6p69FjetJXuo7pu",
+      "position": "7B78CkyetoJKcPudTAcmh3Y1S1VRKnFpos8B1zgfpWwr",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "AeJq8h2cSMt7hR8d1ci5SYRfadtz6qbkNeZCUEkzTMp",
+          "before": "291634290208323",
+          "after": "291192707698574",
+          "delta": "-440807398321"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "66sbJnpZNSMYDi3VAzUXffkZpLgMCHRSsGjV9TomHJE7",
+          "before": "2879068980871",
+          "after": "2878300109581",
+          "delta": "-719460164"
+        }
+      ]
+    },
+    {
+      "signature": "5HjrKfY7wz97HYG9EHfkjn9oxTokr4XF8GpXBjQp6Q5EdTpqCAcJeXDfKJxVJrewcuAmB5EXrV1RUTSo5TUtj7ES",
+      "slot": 425520884,
+      "time": "2026-06-10T09:44:25.000Z",
+      "kind": "Liquidity removed",
+      "authority": "3th2c7cXNbibGf12ozeZuDe5jP2ypRytHtdf844RJ4Jx",
+      "position": "8kD5RrhFDXgdfHrMjm93cFeia6CsHPzavxdxJ5n1ri5m",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "J7XjX3x3B6yn3jZMsvcuM5LTESsXNTUntHgKSvwKyB1g",
+          "before": "291161295382757",
+          "after": "291160898965711",
+          "delta": "-393255904"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "Sj73Ljq1SEa1SUxsVDXJspj8Ae5AmctD4ZLSRaf1kek",
+          "before": "2909141273082",
+          "after": "2909140990075",
+          "delta": "-80570"
+        }
+      ]
+    },
+    {
+      "signature": "3ydnQ2kyDUXaihMTKrU5GGMguotWNnQG15XNrK4QEDwA75Td3PD3BCJe3Fe2WmdF3G8DdMjRUMuhZAGaFYUEDTAD",
+      "slot": 425520781,
+      "time": "2026-06-10T09:43:45.000Z",
+      "kind": "Liquidity removed",
+      "authority": "3EfkHayEA5vz4FeEixwfX9FtXGoNKgU94LTPWWHA8bq4",
+      "position": "4Asfbb9husexMbyKGGcNqehrLb6aRJLssAXnm3nZcy5o",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 5,
+        "innerIndex": null,
+        "name": "decrease_liquidity",
+        "discriminator": "a026d06f685b2c01"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "FATLcCB5n5DH4ZGvc7rd7QWHwKTk5QDYugbBPT3NXS4z",
+          "before": "291644984661563",
+          "after": "291641802345485",
+          "delta": "-3173215437"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "55NuQYKngMLtskQF9gLgXgcHE9HLn6LFJz7VV2XDd5P1",
+          "before": "2878804976955",
+          "after": "2878804399194",
+          "delta": "0"
+        }
+      ]
+    },
+    {
+      "signature": "4UyoFnqLbB39t6srG3QvJrJZvfm7VHxaMxVxMoExa6o4HFEtWvrDr11gksRQEpDt3vdwDPUhriwV8bUDjoTeRe5W",
+      "slot": 425520264,
+      "time": "2026-06-10T09:40:19.000Z",
+      "kind": "Liquidity removed",
+      "authority": "6Fzy5sTHuJKKC4xmV3Pyhj16zNipc8dzHZXrukLV6eQ",
+      "position": "9Qg68Ebot6c49xzytMHWSXBZ6G9dUWPsH43ApPBa8sui",
+      "transactionSigner": true,
+      "instruction": {
+        "outerIndex": 3,
+        "innerIndex": null,
+        "name": "decrease_liquidity_v2",
+        "discriminator": "3a7fbc3e4f52c460"
+      },
+      "changes": [
+        {
+          "symbol": "SOL",
+          "mint": "So11111111111111111111111111111111111111112",
+          "decimals": 9,
+          "vault": "EUuUbDcafPrmVTD5M6qoJAoyyNbihBhugADAxRMn5he9",
+          "ownerAccount": "9WZmYMJi1KfaeBi8VmxyDbkn8hD4qQNsS1C79mYVEmUA",
+          "before": "290686434452849",
+          "after": "290685939919554",
+          "delta": "-489416505"
+        },
+        {
+          "symbol": "USDC",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "decimals": 6,
+          "vault": "2WLWEuKDgkDUccTpbwYp1GToYktiSB1cXvreHUwiSUVP",
+          "ownerAccount": "AvVAKHQiF7xUTomrYgufXXjcgkwvaK8RQDuSdnNgiAAa",
+          "before": "2939779802462",
+          "after": "2939779470918",
+          "delta": "0"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "signature": "c9T1273HMrwn8uWuNjQJAZ5TLTPPjFEzQic1bvT1dxkvDb1pGJaAwwfuzJvSs1SrodXGBdzpBkRUVXH9EHMQTQK",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 7,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "2i9jd7viojQLsM2U9vAGHktry3J1tWKEZeh1UQoL3BhRn8tN9eBgfuHrPiqCzHPRuboYFtpwNM9m3LYktqtj5Sbu",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 3,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "4MmikzKFqFwnvZ7noHhSCnHssFXYhPHWwW2mDFbMKkv6PQ7Ss7ANsRqr1mL4e9hGuPs8pD9ASEaqRDWrQVMTgR8",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "5SqabudJb5QzXC7RPnVo3EPx7eW7g2ysdma9zcS2ZvgjVaAkHqBx83tBHA5EqVMuhw8g13pF2DhE9nt1NRcdmDpr",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 6,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "2yJpj2PVbCrXzyuoiWYtYWsfL6tGqG1uP4vaxCxfdTvyP9hPdWeUSsPYQSfVieYHAVQjBEYrggz5LSHvtLNBgJoY",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 6,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "5TBFDVPv5kFEmGjUTyA682GRLPBjXM9iAb67j5JixgVhcTWgMwvqynd896e8eHhZRH1tU7vWFxAxarjKhriXmwpc",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4uJuvJYLmekFKeLKAUm95UKwdm4aYMU7inX7So9qE4MX6avR9uJm7V2P8W3Yi4SJhj8Jt2ryGbcjUatTNkQBqtr1",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5n2jya8HCn9b37iFKutEe3FGKjALwx4ts2qtM1EYLSqVUXkX2Q7pmT6fSED5QNsVUx5EvEZRbPxMsyyVwfcntUYD",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4oaLPsLm9WGZDuqPaW8uTBEbym1ZWoQ3R8wFzKaXGmoMmLg12uqNHxWusD7nNok973uFmcrbQzC9RpRdn7Y1eUYN",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "WwHmgMajcaPj93RF6VY41153V3owtvyUti5KayLZkgh95PBdxPJf8gLYBeVYxaSUMYJQ1NsopzHA4JBFKp3jLyR",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "excluded",
+      "instructions": []
+    },
+    {
+      "signature": "ZF2kGcLUKY8CUixVSQgpKvykcYMEVTtxC4Sr6eQosd3oxCcrmeQN4bKDmDQGAuZpBE3gHLrAMVs7ydXsXpn2mm6",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "excluded",
+      "instructions": []
+    },
+    {
+      "signature": "4y26CPBkoMqmSgTfW3CjpLU2MvAq3Nm9RDvGY16Sh4ugnnPmyfCcXy2JaMxqx75hjQkbPNgUP6u6NQvrin1XwCLT",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "57LP8Kvg8f6HEKCdvHpF9AgCrjwciTG1px8GzFWwnZKdog51JJc9jgnUo7Bm1uu3MgdRDm9SHmF8x8qVcJCPPR6G",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 9,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "4XXYCyLGRt45A5yptsqS9gN3kuvjsF2QJPn8nrz5LvBC6HwfkXXKrfQf47K8GPRCT8daQdnCgmEgyWy7ggT12Bga",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3r3nTKmhSDqrKMFa7juYUFJuqjDXMTeXpVxRB3dmJeRbE647YB4mieWBfGyPWNQK5g3q7SWz4enswZBoCCajkrud",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "FprGJwatpKkcxKLeRUvZg3Yv7Bj9SdXgx4VkwDS9fJCxeFrPBCBWLgLqbpLkDgnkLZgmtmgEyEcvCux85kTTmWr",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3nddM572mBzi9a1bFwWkt9zoK2WGbrGrTLaq5j1iZzm8UuN9HaapJKwP7Gv8zXRaTs6f6KveqmVTeB7SDFWE12Bo",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3LAdAJ7vD95maxdKdwCRM3pS4cmrTALMcNB7Fxd7749EfWY1FkBPD5YDwbPBC78d2Sfc1gF6KmedW6tZnb7US88U",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3f6Cms7C4shSmVTbkRGRZdmtWD8yxUACDMBeSCUU9EZCv6dTn2KXefzANKrZwSJPDo9hdZrya7HzEaQB9dPFNhLp",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "2Tj2j7ehELnm6cKLHjuQcpvojEuyAXwanMgfBAU6oEq7tHm1CZ7PF1ihLDEZWDEL1VdrdbnCuxAWnFh1KRzoUWhn",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "qHxFKgGYneRR6t2zouk7nZJB76LauLivDRc6m5apbNfkoSVsFjiMsm7GcDXuDZNye75iiLdX7i3jknmPQkew1Cm",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "excluded",
+      "instructions": []
+    },
+    {
+      "signature": "4xs7d5owJLV4JaJbvSaJ2uNV1vz15X8BL6piPXhJm9F3xvGfTsK3Kf9vyqxNrxDgZG75u9ki54pULGAPxBkGkhuJ",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3SEFWsqzZxofCEL7k7e53CSF9EeoHLUPvhNUyRcByTpKohFxb14Wvhvyq5JEzZRgDEqJ4WBuu11HhmX7waMHPsuC",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "5JtgZ42qtBvaFjgzxnWiknd9YGSWo6Ue6Mnk5kxtHyJFCuFUyCpje76MK2fHndNCMcvD8FSq7t3jQjYTw9SyncXh",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 8,
+          "innerIndex": null,
+          "name": "increase_liquidity_by_token_amounts_v2",
+          "discriminator": "effb097cd2c6352b"
+        }
+      ]
+    },
+    {
+      "signature": "58ZbN3f3CWuG6cK8gMjKrcD6NYAJakEDWW5cqSu73bybrmYGbr9HtJBGgkYwG4N8fptEUr9kBw5tnXrZL2gRf4Tf",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3Q6uMmk6ni9XAuaCmzfqw4HotYfwZvY6STcsgvWL6L1i4oCU4nor3vE8FuCaHUbbXs8R2ArCV8LfhgU2Kadq7jGA",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "35sQWwrx67h7VoezAbrUaAXUBAtfjHKKbu526WR8PJKBjZWGadctwi8KmUY8wefdnfSQckt1rTLjvF4vKGtE3Q1H",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "2LheKp6rCRxk57N8zWxALrPub3LCnGfYLjZ3Cb7WvkfW8q1KFHpp6cgf5t1T6kQABDzdi2hLFV5tXoYpAPiamrRi",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4Ge3YBMD6T4XcHo9YuGMy7WkqYQQ1LSUKofZTmPBhSrUPqbQLoxYNiA3VdyywNWSS3fTqcHEzBSgcYXvjdSMBoAS",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5bmvT21f6co82JqJxkh1XoJFAJ59f9TR4QxWuM912rVN8dZHgNqYa2jGiKqwPXTFGpq9MECsg5ExGhMBenXNDiaa",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5jhsqjKU3kz8arix1JdxPLSBaLrjd2BSGwXb5hYC59XGB2ESrt3VVts2TeGZ387p5zKoTh5ptDPZr1ZKaN3vzBeA",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5iJHLwV3EqK3ZgWgLFLrCsuqfkZZm4hL5vthRgNR4bXUXqcEFebDZCjof2A5XkpVAvYMQ9Vzgs4icy1fhscVCec9",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3yccLkNPco9mVVMn6noGkPXAV4xWs6fdNEMaeLEqVEMVCgKpA77gG7Z2V8Wb55MgVPN3nMNJg1CZbJ7ETXWdCL8i",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "664cpWPEz847U41kmVoM7Ks3dMgKABdLFkYb5W9GX9bBr4uRWvxeBLgp4iwf5HFByNkuHPskhsZBkbv8hRZWXDDW",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3MUFa5HmwxWSHP4SxnRbwY7gZHvcb8rgYo5cZaVuDqyX1ndxCBYKmwYvVQoentzHivecxQYYvCNAkHRzAC1nxQvb",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "63gmdPgvX9bt6CZ4RQj2aefjWKT1KEtG55RK5GGjFPK93B1NJAP18UhqCMfoXeyEhYjYGxmc5cRLfLM3Tt3meTXJ",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "21KhjiUBXSqZiteBC2iSPbU5GJgjz5996HWSWzhi3FyNphXtPSJc9EJBFr6czPbkSkGGZqjBnKLNY91xVaMxa46g",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5nSiJb7s7tja1DLNTxHFskmtzjQ6C7ywU4xmQXLvSwP8inRBSsxTKYepXowoXQyt2PJJjnmyur6ZkRQJQ8k676qE",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3W4kBuHLFG6A5cfnKh5jv4Yu6UyvjpseaFgmDW3SiNKRhjq8DPvc4G6aGF1UuhaFK1BoUtbkqjhp9dcuJ7PzjHNj",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "2ShATNRDJdfsSQLRFUEXZEqmu1iKsofPyGNBcEaU5ybZcwhZZveCEbvtFVp7mtRvhWRHumg7teQnAQL2sb5VmLtj",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4674JZiE8MbseduaXFmPxK4CfF95h2QWh4Rq9YsryCVp2D5pJGd7RFeWE5acVT1cWes1n9xFGJsqxXkkjqNup5Wi",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5GAQNXXaooyWPRmySosGL1AEmYKX9RJeSmkFRJ6efjNLtyyhssSiJqwxengtKHBMPmutKJAJaF3rA6Px3xuc4qZg",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "2XDbHPReFb7ZDGRuVBzZT9NMFSUos8kYdWbjfccguwcNZHB5FYPJa4dnKzJnKBFjKm9wty5UUUctwgC1QLXtLrqX",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "295nNSqKdRxoquXwkkjjtuQsHgQMHLYXruyGp5SKK2TD3R3gyKfHaNB9fEiKKnC6dadLPyMVYH2zpKG4DaMRVLpH",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4jW3QudCDZwzPHEG5TxnnNRV9vHao3QVsFn6vAGDoLTptuNyuAMwjUXNH7qQDgHV5T8yQHMXcdGGJXX6NoPJxSEf",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3iNj3s5wcq5QFbai7Q8CSTgDGvXp1FdVrmHMWjfXbTJ4Epwj9Qpj9Tvt1NRhbypm3jSqYVzwqR3GUrAPP2NZsDvk",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "2mjrYaNQuRMkByBPoESA8F3gq3E4hJpDvx1yLThjq3zYjrxH1BCgDGGK79NyAhsTBgdSCJkNiRoyDCjsFvRNB1qB",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3mpNZ3JqRuqzCp9TmDYKhVLcFJtVKc1pfWwMpcsx81j7578Y1rukeLK6GFpqadTqAX4ckEdcyCxG8aHec4PkjTEv",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4SWRAXHP8BYFo21C4x8XYkjCQxUA2M4aeE9zdSVH6KMpvpcuFdvAUYrEDgextAx8EpDLDjbj9P8DKCmSUxL4Gvkq",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "4gXXnL3nHi2HTGQdmutXai3DzGRipdMoxr6yzuUaL76K15BpQS4iTDFqJ7nvycMKTJtpryYpmohJjx9yU2R5VkRf",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4oMpak47W7Y3ZYynViLY2yTLeAuoR3x3SwQURHckCjKXLeSZZEfdthHkg3GqNqLJnTY9SiLcEB8gWMTnbF9XcTso",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3gtGS91PbXyLCmJtAVsD46VbqQB6mBbqHMmi3Sm2hhEfMTeVjCJTn7RVLjADetW61bcNDs8tPMh6gtBqAYnTZA3",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "5hLutgf19CFpEsTZ9g1ME2HzdBwEBjS7y4LE2T5M9dH6KMcwXDDZuUJXw9w9o9BMYdNkKvEE5VWL1ffsBCnGzjVN",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "2NY4Bww4hpKgL6TdPQdMZr1QWZSdHH53m3Nsij1Q7FVSoHWF94pwfqY4yd2myepEBWYVC1mLtxLaxdVQUtGnbNL5",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4YuMnVTKa5ALNKD4eF9oYTncn7W7gXXVCiv7xn5qebp13pPAjk1j7G2NFAPMX2ib2Twwiohsm4KiykSCPYDpazHG",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "5PT1BkUepB55cMypMaTtWVzcSHz4ybw8vyn65C4NUGVPjJpFGgUXDE6cmBTeWtmsESLkarTWSj5VnZchZDymhDLF",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3EQxy5BBo51bd7btT6kn8FZhDnEtjpY18fzitaqWVhDDv4RnGcBfmVAxZf973gg7Acu7kaYqNLDNbx96hbYJfpGX",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3T55P87auwswX9Egf7CRtFNFr8EkWmpUNTgh49CeSwFy5xMMcMzxPzB6f1ssskGVEVr93a165iytusWvJmq5a1zu",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "qbjpKMZG6D4MUoFAhgMi5RLenCBcc7PSyvLwCMU2qgV9XKFJ8CYNF57V6wqHa4xwBbzQFdN93MP7dpPnjBfT4q9",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3kNShHKEf44Gc1usYSKXMqDitLmT7xE2Ntk41a8Pa9uQwujc6QNmcJJbGW9M7ehBhqK2zN9MJGLAgG4DEMvytBGX",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "aT9Tt7NzkcQUsGbhFiXSvLgtYid9YPMYAP8tnY3e2jBBbPHD7fWDBWXMb9LmJ9zeJznhJNatzbjPeaEKfFh2cPy",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3Ja7gKYMFLtgiVc2o4rptcpCfYLtXSof4Zuo75aFun2Eb4nJbgzp4KT62rB8VWg9szha87L5q83QPzxKMcbp1gCS",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4ZUK1339isHF7AnoiqN3d1BCS1R1Dezqf1Jdakpn42vy3khqD7WCPqvgLWdCDBiGjkWZ5QDEGu65qoKZj81qUJy2",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "EEkCtrKDSGDwpvs2xyAGe6x7Ay6n98NrsgUm2fu4RLutw2xwdXowqumudD1X4yg3stuVKZpsAH1jWMBJyVfMqWq",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3R3re3zbbYFfdyehhmRGwZGY7ZHYc4n5YkZgw8gZwaBnfJvftnHJjbVjsNi5PAKAeW7vK7sbHykJuEZkTU9fMMgc",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "224dopSogWDR11vFiqnJPCibnCH97oSqDVva6p5wNyxe6avrtQH2rVEgnqDchFwZkjoN84DGaPhAsAA19daQHyGw",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "3GRF4QwfLHGrFPatqd2uVt8WrGwvqfim2Br1NQCgi8Wj71DnDHZYkkeXptukuzJLoFcewJKt9U3qdtUyd7ixjiKJ",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 4,
+          "innerIndex": null,
+          "name": "increase_liquidity",
+          "discriminator": "2e9cf3760dcdfbb2"
+        }
+      ]
+    },
+    {
+      "signature": "4oHPnRwBsyuPweWZkSPygBxgR4DKPgJ9Cidxf5pph5eM52Wxtz3b3tAibmz4sutBUMgKfZcTHrBjC2ASodrEaNeR",
+      "source": "Finalized Solana RPC Orca position histories",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "3ydnQ2kyDUXaihMTKrU5GGMguotWNnQG15XNrK4QEDwA75Td3PD3BCJe3Fe2WmdF3G8DdMjRUMuhZAGaFYUEDTAD",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "5HjrKfY7wz97HYG9EHfkjn9oxTokr4XF8GpXBjQp6Q5EdTpqCAcJeXDfKJxVJrewcuAmB5EXrV1RUTSo5TUtj7ES",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "3mcMjAdzzgKJJETtZtN9cf4ziFk4psTpPks74op7ig8kFM8YETR7hG6FFG8QZZN7nZaUrFSBpUG5faVbKzzPd53X",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "8JS3YCFMQg1pyUeXKZEHw5Zrg6gzji8oKfMoZ4JBXm6EH25aSfTGTnAEDgRQVC8PMYF8Pr3P92Nz7HPPpaK3eqa",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "4gCSYaQUi67m2dsvFCgcx6shmPm7nEzhiexFCsaYieisUY8MMGvAvwpVKPimuYnmrtHZsAqG2mkHsw7wJ7HNrget",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "2Kqko7wbqfHhuQRfWTNaZtL5pw49C88WbwXHqQzuhsLwjjm66shM1okC8LC6o6FUoM3aVQ1jhZNFAu43BXqe9Wyx",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "3JuozbXLPzHyjZVkLGXvWfDqVm7tdrbY79tLYLhka6iKZNZ5pQTSfJG3k6k9zZTt6iWamnRfQDahmYWyuSdas3AH",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "2MKwk9HEu3ohy97dH4XPEUDTwQdVF9XFdybmZVptXnhH3NCeAGAdgLPQK3LPBvMCHaW3iDE5oqNjWkB1xmvuGXCW",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "3UfWQ82CUVoJTvJzAE3QCDZmygZC3n3wZbEpEXDCWPWsidhxaNs5eYDEjU3qM2gz9skRBANc5RfPU2ahwbkNsvPU",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "27qzHPi6EcrQEPTeTnhAkYKZ8iEEe8sFdvTaaHEXppmamSpFo36aWkvYtzu5k8kxhLWsSHRrZScT7W7U5FqKe13i",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity",
+          "discriminator": "a026d06f685b2c01"
+        }
+      ]
+    },
+    {
+      "signature": "4UyoFnqLbB39t6srG3QvJrJZvfm7VHxaMxVxMoExa6o4HFEtWvrDr11gksRQEpDt3vdwDPUhriwV8bUDjoTeRe5W",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 3,
+          "innerIndex": null,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    },
+    {
+      "signature": "4fwo2eZSYRT51d9sxJzFUmTNqX6t6KkMG1dob5EfhUyQdxmB7Z1WXJmyuv4tSfg7BUbTyi2JCCuBfwRUaRxcyNnP",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 1,
+          "innerIndex": 0,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        },
+        {
+          "outerIndex": 2,
+          "innerIndex": 13,
+          "name": "increase_liquidity_v2",
+          "discriminator": "851d59df45eeb00a"
+        }
+      ]
+    },
+    {
+      "signature": "4rX66umjb2u8KBMi7hKnWjLijNU3wfBu8Kb1FJ8ZCBSoQTkpkWvhVsBxP5qZ4LK8ckVie1MeMQK5Fm3Cwkc9D9T3",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    },
+    {
+      "signature": "aJw3eoJenFEkJJRTxfQRtsTFpoaikYxSipJ8xB7waXcrZJ7SGRCUepH5SLaTo3KHSQCf4J1pUwErshgumifQyRb",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    },
+    {
+      "signature": "9uX7CXYcDhG26JYDYfmacK1Pcp5asQcwKxR5Qt5rRG8YPXrM8Rd8mDWKW488QyvkvRyR7i9Fuhxizfhcz7s88QS",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 1,
+          "innerIndex": 0,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        },
+        {
+          "outerIndex": 2,
+          "innerIndex": 13,
+          "name": "increase_liquidity_v2",
+          "discriminator": "851d59df45eeb00a"
+        }
+      ]
+    },
+    {
+      "signature": "3gqUUK3LHCKqbGoUQVwC8HdGRV2iSp4GHFtq8133gC79HSL22Yz2qQh4y7zE5XCpxNbtuwQm1aTsbHxC3ucC1JYL",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    },
+    {
+      "signature": "3ETE9EUMu2fhD1rFgfCEaHR6aCdPg4wGaBDqc3PGTeGkBNzJMRCEk3MfcVAzMud8W9qoVpkGtqNSNF2K2rjwhsQr",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 1,
+          "innerIndex": 0,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    },
+    {
+      "signature": "4ky4GciapQ61aPtEfGZEJrXzDfq7cA2gyX2KgpzNRBDqQrUybR4ndj4uzoPFEoy5GyF2oocqR1XP7xsPMpH1WWCr",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "unavailable",
+      "instructions": []
+    },
+    {
+      "signature": "5H4B6P9UkYgnytzUmS3x4RXZZayqAFeGjMt2hWxmWffN7WQyBadtxN4BFJWRfDNqdJL37dwE5tFdt7z4CtzMkDVp",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    },
+    {
+      "signature": "37wDS8DdncFxmQCkyiyPFXHKVFSijDn8Mg2EHojmYF14hoMriUsBKsKMvRL3zGJ2n8Hva2WcFK6AksW8dT1zW5ps",
+      "source": "DataStore Orca decrease-liquidity samples, verified via Solana RPC",
+      "status": "verified",
+      "instructions": [
+        {
+          "outerIndex": 5,
+          "innerIndex": null,
+          "name": "decrease_liquidity_v2",
+          "discriminator": "3a7fbc3e4f52c460"
+        }
+      ]
+    }
+  ]
+}

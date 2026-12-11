@@ -6,9 +6,10 @@ const modules = {
   cohorts: ['Wallet cohorts', 'Verified addresses and historical wallet activity are required to compare cohorts.'],
   risk: ['Systemic risk', 'Compare an observed Orca reserve draw with lending debt on the shared assets.'],
   radar: ['Risk radar', 'Verified historical observations are required to flag market anomalies.'],
-  lab: ['Stress lab', 'Verified collateral, debt, and protocol thresholds are required to simulate liquidation exposure.'],
-  liquidations: ['Liquidations', 'Protocol lending positions and current thresholds are required to identify liquidation eligibility.'],
-  liquidity: ['Liquidity', 'Check the SOL and USDC balances of the verified Orca reserve accounts.'],
+  lab: ['Stress lab', 'Change the SOL shock and assumed liquidity depth for the monitored Kamino sample.'],
+  cascade: ['Cascade', 'Model liquidation rounds and SOL selling feedback across the monitored Kamino obligations.'],
+  liquidations: ['Liquidations', 'Estimate the SOL price at which sampled SOL-backed Kamino obligations would reach their liquidation thresholds.'],
+  liquidity: ['Liquidity', 'Trace verified Orca additions and withdrawals to the position and authority that executed them.'],
   stable: ['Stablecoins', 'The market feed includes the latest CoinGecko USDC price.'],
   rwa: ['Tokenized assets', 'A verified Solana asset registry and instrument-level prices are required to track tokenized assets.'],
   replay: ['Market replay', 'Review the dated Orca sample and the outcomes for each candidate transaction.'],
@@ -18,7 +19,7 @@ const modules = {
   developer: ['Developer', 'The market quotes endpoint serves USD prices and 24-hour changes for the terminal.']
 };
 const symbols = ['SOL','BTC','ETH','USDC','JUP','BONK'];
-const evidenceRoutes = new Set(['flows','graph','risk','liquidity','research','investigation','replay']);
+const evidenceRoutes = new Set(['flows','graph','risk','research','investigation','replay']);
 const state = {quotes:[], feed:'current',pending:false, failure:'', route:'', requestedAt:0};
 const quotesApi = '/api/market-quotes';
 const byId = id => document.getElementById(id);
@@ -70,6 +71,15 @@ function renderTerminal(navigation = true) {
       </section>`;
     byId('refresh').addEventListener('click',() => {
       if (!state.pending) refreshQuotes(true);
+    });
+    return;
+  }
+  if (['liquidity','liquidations','cascade','lab'].includes(state.route)) {
+    const route = state.route;
+    import('./capital-risk.js').then(({renderCapitalRisk}) => {
+      if (state.route === route) renderCapitalRisk(content,route);
+    }).catch(() => {
+      if (state.route === route) content.textContent = 'Capital risk evidence is currently unavailable.';
     });
     return;
   }

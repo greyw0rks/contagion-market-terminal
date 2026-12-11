@@ -94,7 +94,7 @@ function lendingExposure(report) {
   }).join('');
   return `<section class="research-panel"><h2>Shared Kamino lending exposure</h2>
     <p>These Orca vault mints also back reserves in the <a href="${explorer('address',snapshot.market)}" target="_blank" rel="noopener noreferrer">Kamino main market</a>. Reserve balances were read from finalized Solana accounts at slot ${safe(snapshot.slot)}.</p>
-    <p>Borrowed share is outstanding debt divided by outstanding debt plus available reserve liquidity. Debt shown in tokens is rounded down to one base unit. The shared-mint link measures dependency, while causal attribution and liquidation analysis require position-level obligations and oracle inputs.</p>
+    <p>Borrowed share is outstanding debt divided by outstanding debt plus available reserve liquidity. Debt shown in tokens is rounded down to one base unit. Follow the shared mints to <a class="text-link" href="#liquidity">verified LP activity</a>, <a class="text-link" href="#liquidations">borrower thresholds</a> and the <a class="text-link" href="#cascade">cascade model</a>.</p>
     <div class="table-wrap"><table><thead><tr><th scope="col">Shared reserve mint</th><th scope="col">Outstanding debt</th><th scope="col">Available liquidity</th><th scope="col">Borrowed share</th><th scope="col">Reserve update slot</th><th scope="col">Evidence</th></tr></thead>
     <tbody>${rows}</tbody></table></div></section>`;
 }
